@@ -406,6 +406,15 @@ th {
   border: 0;
 }
 
+.reset {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin: 0 0 10px;
+  font-size: 13px;
+}
+
 .tries {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -434,7 +443,8 @@ th {
   margin: 12px 0;
 }
 
-.mtabs button {
+.mtabs button,
+.reset button {
   font: 13px var(--ui);
   padding: 7px 12px;
   border: 1px solid #7f9db9;

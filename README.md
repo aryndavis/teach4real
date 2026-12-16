@@ -74,7 +74,7 @@ teach4real/
 
 You can jump straight to a user with `school-mode/index.html#student` or `#teacher`.
 
-Nothing is saved, so refreshing the page resets everything. The sample conversations, student names, and exit tickets are made up.
+Nothing is saved. To start over, use **Reset the prototype** above the demo, or **Reset** in its Start menu. The sample conversations, student names, and exit tickets are made up.
 
 ## Where to change things (school-mode/app.js)
 
