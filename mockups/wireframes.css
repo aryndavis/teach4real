@@ -1,0 +1,388 @@
+/* Clickable wireframes, drawn to match digital-prototype.png.
+   --u is one pixel of that 1542 x 1022 image. Icons are cropped from it. */
+:root {
+  --u: calc(100vw / 1542);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  position: relative;
+  margin: 0;
+  background: #838383;
+  color: #fff;
+  font:
+    380 calc(18.8 * var(--u)) / calc(24.5 * var(--u)) 'Noto Sans',
+    'Open Sans',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover,
+button[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 0.25em;
+}
+
+button:disabled {
+  opacity: 0.5;
+  text-decoration: none;
+  cursor: default;
+}
+
+:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+}
+
+h2 {
+  margin: 0;
+  font-size: calc(38.5 * var(--u));
+  font-weight: 380;
+  line-height: 1.2;
+}
+
+/* Plain white text above and below the drawing, like the hints */
+.pages {
+  position: absolute;
+  z-index: 1;
+  top: calc(34 * var(--u));
+  left: calc(105 * var(--u));
+  display: flex;
+  gap: calc(48 * var(--u));
+}
+
+.path {
+  display: flex;
+  align-items: baseline;
+  gap: calc(22 * var(--u));
+  padding: calc(14 * var(--u)) calc(40 * var(--u)) calc(34 * var(--u)) calc(249 * var(--u));
+}
+
+.path ol {
+  display: flex;
+  flex-wrap: wrap;
+  gap: calc(8 * var(--u)) calc(14 * var(--u));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.path li + li::before {
+  content: '→';
+  margin-right: calc(14 * var(--u));
+}
+
+.stage {
+  position: relative;
+  height: calc(1022 * var(--u));
+}
+
+.chat {
+  position: absolute;
+  left: calc(105 * var(--u));
+  top: calc(95 * var(--u));
+  width: calc(1122 * var(--u));
+  height: calc(799 * var(--u));
+  background: #191919;
+}
+
+.log {
+  position: absolute;
+  inset: 0 0 calc(80 * var(--u));
+  overflow-y: auto;
+  scrollbar-width: none;
+  padding: calc(35 * var(--u)) calc(104 * var(--u)) 0 calc(139 * var(--u));
+}
+
+.me {
+  width: fit-content;
+  max-width: 75%;
+  min-height: calc(54 * var(--u));
+  margin: 0 0 calc(47 * var(--u)) auto;
+  padding: calc(14 * var(--u)) calc(19 * var(--u));
+  border-radius: calc(14 * var(--u));
+  background: #252525;
+  color: #e6e6e6;
+  overflow-wrap: anywhere;
+}
+
+.ai {
+  margin: 0 0 calc(40 * var(--u));
+  color: #e6e6e6;
+  font:
+    400 calc(20 * var(--u)) / 1.45 'Source Serif 4',
+    Georgia,
+    serif;
+  letter-spacing: -0.028em;
+}
+
+.ai p {
+  margin: 0;
+}
+
+.icons,
+.plus,
+.tools {
+  flex: none;
+  background: url(digital-prototype.png) no-repeat;
+  background-size: calc(1542 * var(--u)) auto;
+}
+
+.icons {
+  width: calc(136 * var(--u));
+  height: calc(24 * var(--u));
+  margin: calc(11 * var(--u)) 0 0 calc(-2 * var(--u));
+  background-position: calc(-242 * var(--u)) calc(-270 * var(--u));
+}
+
+.reply {
+  position: absolute;
+  left: calc(115 * var(--u));
+  bottom: calc(13 * var(--u));
+  display: flex;
+  align-items: center;
+  width: calc(922 * var(--u));
+  height: calc(53 * var(--u));
+  padding: 0 calc(10 * var(--u)) 0 calc(14 * var(--u));
+  border: 1px solid #434343;
+  border-radius: calc(16 * var(--u));
+  background: #303030;
+}
+
+.plus {
+  width: calc(24 * var(--u));
+  height: calc(24 * var(--u));
+  background-position: calc(-234 * var(--u)) calc(-843 * var(--u));
+}
+
+.tools {
+  width: calc(124 * var(--u));
+  height: calc(28 * var(--u));
+  background-position: calc(-1008 * var(--u)) calc(-840 * var(--u));
+}
+
+.reply input {
+  flex: 1;
+  min-width: 0;
+  margin-left: calc(14 * var(--u));
+  padding: 0;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: #e6e6e6;
+  font: inherit;
+}
+
+.reply input::placeholder {
+  color: #8f8f8f;
+  opacity: 1;
+}
+
+.reply:focus-within {
+  border-color: #7a7a7a;
+}
+
+.reading,
+.box {
+  border-radius: calc(12 * var(--u));
+  background: #ececec;
+  color: #000;
+  text-align: center;
+}
+
+.reading {
+  position: absolute;
+  left: calc(1247 * var(--u));
+  top: calc(171 * var(--u));
+  width: calc(278 * var(--u));
+  min-height: calc(433 * var(--u));
+  padding: calc(14 * var(--u)) 0 calc(4 * var(--u));
+  font-size: calc(17.4 * var(--u));
+  line-height: calc(23.6 * var(--u));
+}
+
+.reading h2 {
+  margin-bottom: calc(33 * var(--u));
+  font-size: calc(22.7 * var(--u));
+  line-height: calc(28 * var(--u));
+}
+
+.reading p {
+  margin: 0 calc(-2 * var(--u)) calc(23.6 * var(--u));
+}
+
+.reading p:last-child {
+  margin-bottom: 0;
+}
+
+.reading .play {
+  margin-inline: calc(14 * var(--u));
+}
+
+.reading button {
+  width: 100%;
+}
+
+.hints {
+  position: absolute;
+  left: calc(249 * var(--u));
+  top: calc(908 * var(--u));
+  display: flex;
+  align-items: center;
+  height: calc(102 * var(--u));
+}
+
+.hints .col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: calc(8 * var(--u));
+  width: calc(176 * var(--u));
+  text-align: center;
+}
+
+.hints .col:nth-child(2) {
+  margin-left: calc(10 * var(--u));
+}
+
+.hints .off {
+  margin: 0 0 0 calc(22 * var(--u));
+  text-align: left;
+}
+
+.box {
+  position: absolute;
+  left: calc(992 * var(--u));
+  top: calc(907 * var(--u));
+  width: calc(546 * var(--u));
+  height: calc(111 * var(--u));
+  overflow: hidden;
+}
+
+.box > button,
+.box > div {
+  display: grid;
+  place-items: center;
+  width: 100%;
+  height: 100%;
+}
+
+.box .big {
+  padding-left: calc(25 * var(--u));
+  font-size: calc(37.8 * var(--u));
+  line-height: 1.2;
+  text-shadow: 0 calc(2 * var(--u)) calc(4 * var(--u)) rgb(0 0 0 / 0.25);
+}
+
+.box .big:hover {
+  text-decoration: none;
+}
+
+.box textarea {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: calc(14 * var(--u)) calc(20 * var(--u));
+  border: 0;
+  outline: 0;
+  background: none;
+  color: #000;
+  font: inherit;
+  resize: none;
+}
+
+.box textarea::placeholder {
+  color: #5a5a5a;
+  opacity: 1;
+}
+
+/* Phones: the same pieces, stacked */
+@media (max-width: 700px) {
+  :root {
+    --u: 0.78px;
+  }
+
+  .pages {
+    position: static;
+    flex-wrap: wrap;
+    gap: 4px 20px;
+    padding: 12px 12px 0;
+  }
+
+  .pages button,
+  .path button,
+  .hints button {
+    min-height: 32px;
+  }
+
+  .stage {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: auto;
+    padding: 12px;
+  }
+
+  .chat,
+  .reading,
+  .hints,
+  .box {
+    position: relative;
+    inset: auto;
+    width: 100%;
+  }
+
+  .chat {
+    height: 430px;
+  }
+
+  .log {
+    padding-inline: 16px;
+  }
+
+  .reply {
+    inset-inline: 10px;
+    width: auto;
+  }
+
+  .reply input,
+  .box textarea {
+    font-size: 16px;
+  }
+
+  .reading {
+    min-height: 0;
+    padding-inline: 12px;
+  }
+
+  .hints {
+    height: auto;
+    min-height: 80px;
+  }
+
+  .hints .col {
+    flex: 1;
+  }
+
+  .box .big {
+    padding: 0;
+    font-size: 24px;
+  }
+
+  .path {
+    padding: 0 12px 16px;
+  }
+}

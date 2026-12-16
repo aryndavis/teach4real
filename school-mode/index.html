@@ -1,0 +1,682 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Mode prototype</title>
+    <meta
+      name="description"
+      content="A prototype of School Mode, which answers students' questions about a reading with questions and hints." />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="room">
+      <div class="lcd">
+        <span class="asset" aria-hidden="true">RM 214 · PC-07 <b></b></span>
+        <div class="screen" id="screen">
+          <div class="boot" id="boot">
+            <div class="bootlogo">School Mode<small>a Teach4Real tool</small></div>
+            <div class="bootbar"><i></i></div>
+            <p class="copy">Room 214 Computer Lab · click to skip</p>
+          </div>
+
+          <div class="welcome" id="login" hidden>
+            <div class="wtop"></div>
+            <div class="wmid">
+              <div class="wleft">
+                <div class="bootlogo">School Mode<small>a Teach4Real tool</small></div>
+                <p>To begin, click your user name</p>
+              </div>
+              <div class="vdiv"></div>
+              <div class="ulist">
+                <button class="user" data-act="login" data-id="student">
+                  <svg class="pic" viewBox="0 0 56 56" aria-hidden="true">
+                    <rect width="56" height="56" fill="#F7D36B" />
+                    <circle
+                      cx="28"
+                      cy="28"
+                      r="17"
+                      fill="#E8742C"
+                      stroke="#7A3610"
+                      stroke-width="2" />
+                    <path
+                      d="M11 28h34M28 11v34M16 16c7 6 7 18 0 24M40 16c-7 6-7 18 0 24"
+                      fill="none"
+                      stroke="#7A3610"
+                      stroke-width="2" /></svg
+                  ><span>Michael<small>Student · English 9</small></span>
+                </button>
+                <button class="user" data-act="login" data-id="teacher">
+                  <svg class="pic" viewBox="0 0 56 56" aria-hidden="true">
+                    <rect width="56" height="56" fill="#A6D3F2" />
+                    <circle cx="23" cy="32" r="13" fill="#D9312A" />
+                    <circle cx="33" cy="32" r="13" fill="#D9312A" />
+                    <rect x="27" y="12" width="3" height="9" fill="#6B3E1E" />
+                    <path d="M30 17c6-6 12-4 13-2-5 4-9 4-13 2z" fill="#4E9A2E" />
+                    <circle cx="21" cy="28" r="3" fill="#F38A84" /></svg
+                  ><span>Ms. Smith<small>Teacher · English 9</small></span>
+                </button>
+              </div>
+            </div>
+            <div class="wbot">
+              <span
+                >Prototype: School Mode has no AI model. It only knows the readings your teacher
+                adds.</span
+              ><span>Use the Start menu to log off when you're done.</span>
+            </div>
+          </div>
+
+          <div class="bliss"></div>
+          <div class="desktop" id="desk" hidden>
+            <div class="icons">
+              <button class="icon" data-act="open" data-id="think" data-u="student">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <rect
+                    x="3"
+                    y="5"
+                    width="34"
+                    height="23"
+                    rx="4"
+                    fill="#fff"
+                    stroke="#2A5DB8"
+                    stroke-width="2" />
+                  <path d="M10 28l-2 8 9-8z" fill="#fff" stroke="#2A5DB8" stroke-width="2" />
+                  <circle cx="14" cy="17" r="2.5" fill="#F0B400" />
+                  <rect x="19" y="15" width="12" height="4" rx="2" fill="#7FB0EE" /></svg
+                ><span>School Mode</span>
+              </button>
+              <button class="icon" data-act="open" data-id="check" data-u="student">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <circle cx="17" cy="17" r="11" fill="#DDEEFF" stroke="#555" stroke-width="3" />
+                  <path d="M25 25l10 10" stroke="#8B5A2B" stroke-width="5" stroke-linecap="round" />
+                  <path d="M12 17l4 4 7-8" stroke="#21A121" stroke-width="3" fill="none" /></svg
+                ><span>Check an AI answer</span>
+              </button>
+              <button class="icon" data-act="open" data-id="exit" data-u="student">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M8 4h18l7 7v25H8z" fill="#fff" stroke="#777" stroke-width="2" />
+                  <path d="M26 4v7h7" fill="#E8E8E8" stroke="#777" stroke-width="2" />
+                  <path d="M13 18h15M13 23h15M13 28h10" stroke="#2A5DB8" stroke-width="2" /></svg
+                ><span>Exit ticket</span>
+              </button>
+              <button class="icon" data-act="open" data-id="readings" data-u="teacher">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path
+                    d="M4 8c6-2 11-2 16 2v24c-5-4-10-4-16-2z"
+                    fill="#fff"
+                    stroke="#2A5DB8"
+                    stroke-width="2" />
+                  <path
+                    d="M36 8c-6-2-11-2-16 2v24c5-4 10-4 16-2z"
+                    fill="#fff"
+                    stroke="#2A5DB8"
+                    stroke-width="2" />
+                  <path d="M8 15h8M8 20h8M24 15h8M24 20h8" stroke="#999" stroke-width="1.5" /></svg
+                ><span>Readings</span>
+              </button>
+              <button class="icon" data-act="open" data-id="assignments" data-u="teacher">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <rect
+                    x="7"
+                    y="6"
+                    width="26"
+                    height="30"
+                    rx="2"
+                    fill="#C98A3C"
+                    stroke="#7A4E17"
+                    stroke-width="2" />
+                  <rect x="11" y="11" width="18" height="21" fill="#fff" />
+                  <rect x="14" y="3" width="12" height="6" rx="2" fill="#BBB" stroke="#666" />
+                  <path d="M14 17h12M14 22h12M14 27h8" stroke="#2A5DB8" stroke-width="2" /></svg
+                ><span>Assignments</span>
+              </button>
+              <button class="icon" data-act="open" data-id="dash" data-u="teacher">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <rect
+                    x="3"
+                    y="4"
+                    width="34"
+                    height="30"
+                    fill="#fff"
+                    stroke="#2A5DB8"
+                    stroke-width="2" />
+                  <rect x="9" y="20" width="5" height="10" fill="#3B8F2E" />
+                  <rect x="17" y="12" width="5" height="18" fill="#2A5DB8" />
+                  <rect x="25" y="16" width="5" height="14" fill="#E2A000" /></svg
+                ><span>Class dashboard</span>
+              </button>
+              <button class="icon" data-act="open" data-id="bank" data-u="teacher">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path
+                    d="M4 10h12l3 3h17v21H4z"
+                    fill="#F5D26B"
+                    stroke="#A47B12"
+                    stroke-width="2" />
+                  <rect x="9" y="17" width="22" height="13" fill="#fff" stroke="#999" />
+                  <path d="M12 21h16M12 25h12" stroke="#2A5DB8" stroke-width="2" /></svg
+                ><span>Question bank</span>
+              </button>
+              <button class="icon" data-act="open" data-id="tickets" data-u="teacher">
+                <svg viewBox="0 0 40 40" aria-hidden="true">
+                  <path
+                    d="M4 10h12l3 3h17v21H4z"
+                    fill="#F5D26B"
+                    stroke="#A47B12"
+                    stroke-width="2" />
+                  <path d="M8 16h24v16H8z" fill="#FFE9A6" /></svg
+                ><span>Exit tickets</span>
+              </button>
+            </div>
+
+            <!-- STUDENT: School Mode -->
+            <section class="win" id="w-think" aria-labelledby="th" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <rect x="3" y="5" width="34" height="23" rx="4" fill="#fff" />
+                  <path d="M10 28l-2 8 9-8z" fill="#fff" />
+                </svg>
+                <h2 id="th">School Mode</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>Edit</span><span>View</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <div class="tgrid">
+                  <div>
+                    <div class="rsel">
+                      <label for="rs1">Reading:</label
+                      ><select id="rs1" class="rpick"></select
+                      ><span id="hintCount" style="margin-left: auto"></span>
+                    </div>
+                    <p
+                      class="small"
+                      style="
+                        background: #ffffe1;
+                        border: 1px solid #e6d27a;
+                        padding: 4px 8px;
+                        margin-bottom: 6px;
+                      ">
+                      School Mode is for exploring ideas, and it answers with questions. Ms. Smith
+                      can read what you write here, grouped with the class by theme, but she won't
+                      see your name with it. She reads these to see where the class needs more
+                      support and to plan what to go over next. Nothing here is graded, and you
+                      don't have to use it.
+                    </p>
+                    <fieldset class="assign" id="assign" hidden>
+                      <legend>Assignment from Ms. Smith</legend>
+                      <ul class="rlist" id="assignList"></ul>
+                    </fieldset>
+                    <div class="log" id="log" aria-live="polite"></div>
+                    <form class="compose" id="compose">
+                      <label for="msg" class="sr">Your question or idea</label
+                      ><input
+                        id="msg"
+                        autocomplete="off"
+                        placeholder="Ask a question or share an idea about the reading" /><button
+                        class="btn pri"
+                        type="submit">
+                        Send
+                      </button>
+                    </form>
+                    <p class="small mute" style="margin: 8px 0 2px">
+                      Need help developing your idea? Pick a tool:
+                    </p>
+                    <div class="chips" id="chips" style="margin-top: 0"></div>
+                  </div>
+                  <div>
+                    <fieldset>
+                      <legend>The reading</legend>
+                      <p class="small mute" style="margin-bottom: 6px">
+                        Click "Use" to add a line to your message as evidence.
+                      </p>
+                      <div class="rtext" id="read"></div>
+                    </fieldset>
+                    <fieldset>
+                      <legend><label for="jot">My jot (only you can see this)</label></legend>
+                      <textarea
+                        id="jot"
+                        rows="3"
+                        placeholder="Write your idea before you ask anything..."></textarea>
+                    </fieldset>
+                  </div>
+                </div>
+              </div>
+              <div class="status">
+                <span>Ready</span><span id="stReading"></span><span>Hints only</span>
+              </div>
+            </section>
+
+            <!-- STUDENT: Check an AI answer -->
+            <section class="win" id="w-check" aria-labelledby="ch" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <circle cx="17" cy="17" r="11" fill="#fff" />
+                </svg>
+                <h2 id="ch">Check an AI answer</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>View</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <p>
+                  Got an answer from an AI tool? Paste it here. School Mode splits it into claims
+                  and checks any quotes word for word against the reading. You decide whether each
+                  claim holds up.
+                </p>
+                <div class="rsel">
+                  <label for="rs2">Check against:</label
+                  ><select id="rs2" class="rpick"></select>
+                </div>
+                <label for="aitext" class="sr">AI answer</label
+                ><textarea
+                  id="aitext"
+                  rows="5"
+                  placeholder="Paste the AI answer here..."></textarea>
+                <div style="margin-top: 8px">
+                  <button class="btn pri" data-act="docheck">Check it</button
+                  ><button class="btn" data-act="example">Try an example answer</button>
+                </div>
+                <div id="checks"></div>
+              </div>
+              <div class="status">
+                <span>Ready</span><span id="chkStatus">No answer checked yet</span>
+              </div>
+            </section>
+
+            <!-- STUDENT: Exit ticket -->
+            <section class="win" id="w-exit" aria-labelledby="eh" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M8 4h18l7 7v25H8z" fill="#fff" />
+                </svg>
+                <h2 id="eh">exit_ticket.doc - Notepad</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>Edit</span><span>Format</span><span>Help</span>
+              </div>
+              <form class="wbody" id="exitf" style="max-width: 760px">
+                <p style="font-size: 15px; font-weight: 700; margin-bottom: 2px">
+                  Exit ticket (not graded)
+                </p>
+                <p
+                  class="small"
+                  style="
+                    background: #ffffe1;
+                    border: 1px solid #e6d27a;
+                    padding: 4px 8px;
+                    margin: 6px 0 12px;
+                  ">
+                  School Mode is off for the exit ticket, so answer on your own. This is where you
+                  show how your ideas developed. Ms. Smith will see it with your name.
+                </p>
+                <div id="exitQs"></div>
+                <div
+                  style="
+                    display: flex;
+                    justify-content: space-between;
+                    align-items: center;
+                    flex-wrap: wrap;
+                    gap: 8px;
+                  ">
+                  <span class="small mute">Only Ms. Smith sees this. It isn't graded.</span
+                  ><button class="btn pri" type="submit">Turn in</button>
+                </div>
+                <p id="exitMsg" role="status" style="font-weight: 700; margin-top: 6px"></p>
+              </form>
+              <div class="status"><span>Ready</span></div>
+            </section>
+
+            <!-- TEACHER: Readings -->
+            <section class="win" id="w-readings" aria-labelledby="rh" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M4 8c6-2 11-2 16 2v24c-5-4-10-4-16-2z" fill="#fff" />
+                  <path d="M36 8c-6-2-11-2-16 2v24c5-4 10-4 16-2z" fill="#fff" />
+                </svg>
+                <h2 id="rh">Readings</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>Edit</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <p
+                  class="small"
+                  style="
+                    background: #ffffe1;
+                    border: 1px solid #e6d27a;
+                    padding: 4px 8px;
+                    margin-bottom: 10px;
+                  ">
+                  The readings you add here are the only information School Mode has. It can't look
+                  anything up, so it can only point students back to these texts.
+                </p>
+                <div class="tgrid2">
+                  <fieldset>
+                    <legend>Readings students can choose</legend>
+                    <ul class="rlist" id="rlist"></ul>
+                  </fieldset>
+                  <fieldset>
+                    <legend>Add a reading</legend>
+                    <form id="addr">
+                      <label for="rt" class="small">Title</label
+                      ><input
+                        id="rt"
+                        placeholder="e.g. Of Mice and Men, Chapter 3"
+                        style="margin-bottom: 8px" />
+                      <label for="rx" class="small">Text (one line per line of the reading)</label
+                      ><textarea
+                        id="rx"
+                        rows="9"
+                        placeholder="Paste the reading here..."></textarea>
+                      <div style="margin-top: 8px; text-align: right">
+                        <button class="btn pri" type="submit">Add reading</button>
+                      </div>
+                      <p id="addrMsg" role="status" class="small" style="font-weight: 700"></p>
+                    </form>
+                  </fieldset>
+                </div>
+                <fieldset>
+                  <legend>Word definitions</legend>
+                  <p class="small mute">
+                    Students see these when they ask what a word means. Without one, School Mode
+                    points them to where the word appears.
+                  </p>
+                  <div class="tgrid2" style="margin-top: 8px">
+                    <div>
+                      <label for="dr" class="small">Reading</label
+                      ><select id="dr"></select>
+                      <ul class="rlist" id="dlist" style="margin-top: 8px"></ul>
+                    </div>
+                    <form id="addd">
+                      <label for="dw" class="small">Word</label
+                      ><input
+                        id="dw"
+                        autocomplete="off"
+                        placeholder="e.g. dignity"
+                        style="margin-bottom: 8px" />
+                      <label for="dd" class="small">Short definition</label
+                      ><input id="dd" autocomplete="off" placeholder="e.g. worth or honor" />
+                      <div style="margin-top: 8px; text-align: right">
+                        <button class="btn pri" type="submit">Add definition</button>
+                      </div>
+                      <p id="adddMsg" role="status" class="small" style="font-weight: 700"></p>
+                    </form>
+                  </div>
+                </fieldset>
+              </div>
+              <div class="status"><span>Ready</span><span id="rcount"></span></div>
+            </section>
+
+            <!-- TEACHER: Assignments -->
+            <section class="win" id="w-assignments" aria-labelledby="ah" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <rect x="7" y="6" width="26" height="30" rx="2" fill="#fff" />
+                </svg>
+                <h2 id="ah">Assignments</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>Edit</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <p
+                  class="small"
+                  style="
+                    background: #ffffe1;
+                    border: 1px solid #e6d27a;
+                    padding: 4px 8px;
+                    margin-bottom: 10px;
+                  ">
+                  Students see these questions in School Mode when they pick the reading. They don't
+                  turn in answers here. The Assignment hint button helps them understand the
+                  question and find evidence.
+                </p>
+                <div class="tgrid2">
+                  <fieldset>
+                    <legend>Assigned questions</legend>
+                    <ul class="rlist" id="alist"></ul>
+                  </fieldset>
+                  <fieldset>
+                    <legend>Assign a question</legend>
+                    <form id="adda">
+                      <label for="ar" class="small">Reading</label
+                      ><select id="ar" style="width: 100%; margin-bottom: 8px"></select>
+                      <label for="aq" class="small">Question</label
+                      ><textarea
+                        id="aq"
+                        rows="4"
+                        placeholder="e.g. What does this scene show about Tybalt?"></textarea>
+                      <div style="margin-top: 8px; text-align: right">
+                        <button class="btn pri" type="submit">Assign</button>
+                      </div>
+                      <p id="addaMsg" role="status" class="small" style="font-weight: 700"></p>
+                    </form>
+                  </fieldset>
+                </div>
+              </div>
+              <div class="status"><span>Ready</span></div>
+            </section>
+
+            <!-- TEACHER: Dashboard -->
+            <section class="win" id="w-dash" aria-labelledby="dh2" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <rect x="3" y="4" width="34" height="30" fill="#fff" />
+                </svg>
+                <h2 id="dh2">Class dashboard - English 9</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>View</span><span>Reports</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <p class="small mute" style="margin-bottom: 6px">
+                  Includes made-up sample conversations, plus whatever you ask as Michael in this
+                  demo.
+                </p>
+                <p
+                  class="small"
+                  style="
+                    background: #ffffe1;
+                    border: 1px solid #e6d27a;
+                    padding: 4px 8px;
+                    margin-bottom: 6px;
+                  ">
+                  <b>About these transcripts:</b> You can read full School Mode conversations,
+                  grouped by the themes students asked about. Names are never shown, but a student's
+                  own words may still give away who they are. School Mode is for exploring. To see
+                  what each student can explain on their own, read the exit tickets, which do show
+                  names.
+                </p>
+                <p
+                  class="small"
+                  style="
+                    background: #ffffe1;
+                    border: 1px solid #e6d27a;
+                    padding: 4px 8px;
+                    margin-bottom: 12px;
+                  ">
+                  Read this alongside conversations, written work, and exit tickets. Students who
+                  rarely use School Mode won't show up here, and question counts are not a measure
+                  of effort or understanding.
+                </p>
+                <fieldset>
+                  <legend>What students asked, grouped by theme</legend>
+                  <p class="small mute">
+                    Open a theme to read its conversations. A conversation can show up under more
+                    than one theme.
+                  </p>
+                  <div id="themes"></div>
+                </fieldset>
+              </div>
+              <div class="status"><span>Ready</span><span>No names shown</span></div>
+            </section>
+
+            <section class="win" id="w-bank" aria-labelledby="bh" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M4 10h12l3 3h17v21H4z" fill="#F5D26B" />
+                </svg>
+                <h2 id="bh">Question bank</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>Edit</span><span>Help</span>
+              </div>
+              <div class="wbody">
+                <p>
+                  School Mode picks its replies from these lists using simple keyword rules, like
+                  the ELIZA chatbot. These questions work with any reading. Add your own and
+                  students will start seeing them.
+                </p>
+                <div class="bank" id="bank"></div>
+                <fieldset>
+                  <legend>Assignment hints</legend>
+                  <p class="small mute">
+                    The Assignment hint button uses these instead, in this order.
+                  </p>
+                  <ol id="ahints"></ol>
+                </fieldset>
+                <fieldset>
+                  <legend>Add a question</legend>
+                  <form class="addq" id="addq">
+                    <label class="sr" for="qt">Question type</label
+                    ><select id="qt"></select
+                    ><label class="sr" for="qq">New question</label
+                    ><input
+                      id="qq"
+                      placeholder="e.g. How might a different character see this?" /><button
+                      class="btn"
+                      type="submit">
+                      Add
+                    </button>
+                  </form>
+                </fieldset>
+              </div>
+              <div class="status"><span>Ready</span></div>
+            </section>
+
+            <section class="win" id="w-tickets" aria-labelledby="xh" hidden>
+              <div class="wtb">
+                <svg class="ic" viewBox="0 0 40 40" aria-hidden="true">
+                  <path d="M4 10h12l3 3h17v21H4z" fill="#F5D26B" />
+                </svg>
+                <h2 id="xh">Exit tickets</h2>
+                <div class="wctl">
+                  <button data-act="close" aria-label="Minimize">_</button
+                  ><button data-act="close" class="x" aria-label="Close">×</button>
+                </div>
+              </div>
+              <div class="menu" aria-hidden="true">
+                <span>File</span><span>View</span><span>Help</span>
+              </div>
+              <div class="wbody" style="max-width: 760px">
+                <p class="mute">
+                  Ungraded. Exit tickets show names, so you can see who can explain their reasoning
+                  on their own and who needs more support. School Mode conversations never do.
+                </p>
+                <fieldset>
+                  <legend>Who has turned it in</legend>
+                  <p id="tkCount" style="font-weight: 700; margin-bottom: 4px"></p>
+                  <ul class="rlist roster" id="tkList"></ul>
+                  <p class="small mute" style="margin-top: 8px">
+                    These are made-up students. To change Michael's status, turn in an exit ticket
+                    as Michael.
+                  </p>
+                </fieldset>
+                <fieldset>
+                  <legend>Answers</legend>
+                  <div id="tickets"></div>
+                </fieldset>
+                <fieldset>
+                  <legend>Edit the questions</legend>
+                  <p class="small mute">
+                    Changes save as you type. Exit tickets that are already turned in keep the
+                    questions those students answered.
+                  </p>
+                  <ol class="qedit" id="qedit"></ol>
+                  <button type="button" class="btn" data-act="newq">Add a question</button>
+                </fieldset>
+              </div>
+              <div class="status"><span>Ready</span></div>
+            </section>
+
+            <div class="smenu" id="startmenu" hidden>
+              <div class="smhead">
+                <svg class="pic" id="smpic" viewBox="0 0 56 56" aria-hidden="true"></svg
+                ><span id="smuser"></span>
+              </div>
+              <div class="smbody">
+                <ul id="smlist"></ul>
+                <div class="r">
+                  Room 214 Computer Lab<br /><br />Please log off when you're done.
+                </div>
+              </div>
+              <div class="smfoot">
+                <button data-act="logoff"><i></i>Log Off</button>
+              </div>
+            </div>
+            <div class="task">
+              <button class="start" data-act="start" aria-label="Start menu">
+                <svg width="18" height="18" viewBox="0 0 16 16" aria-hidden="true">
+                  <rect x="1" y="1" width="6" height="6" fill="#fff" />
+                  <rect x="9" y="1" width="6" height="6" fill="#fff" opacity=".8" />
+                  <rect x="1" y="9" width="6" height="6" fill="#fff" opacity=".8" />
+                  <rect x="9" y="9" width="6" height="6" fill="#fff" /></svg
+                >start
+              </button>
+              <div class="tasks">
+                <button class="tbtn on" id="taskApp" data-act="close" hidden></button>
+              </div>
+              <div class="tray"><span class="who" id="whoami"></span><span id="clock"></span></div>
+            </div>
+          </div>
+        </div>
+        <div class="strip">
+          <span class="lbl">SCHOOL MODE LAB DISPLAY</span><i></i><i></i><i></i
+          ><span class="pwr" role="img" aria-label="Power on"></span>
+        </div>
+      </div>
+      <div class="neck"></div>
+      <div class="foot"></div>
+    </div>
+    <div class="desk">
+      <div class="deskrow">
+        <div class="kbd" id="kbd" aria-hidden="true"></div>
+        <div class="mouse" aria-hidden="true"></div>
+      </div>
+      <p class="note">
+        Prototype. School Mode has no AI model inside and knows only the readings the teacher adds.
+        Log on as Michael, then as Ms. Smith.
+      </p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

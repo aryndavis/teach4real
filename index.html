@@ -1,0 +1,964 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teach4Real</title>
+    <meta
+      name="description"
+      content="Teach4Real is a proposed curriculum and AI interface for ninth-grade English classes, featuring School Mode, which answers students with questions and hints." />
+    <script src="js/table-labels.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&amp;family=Libre+Franklin:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/site.css" />
+  </head>
+  <body>
+    <header class="wrap mast">
+      <div class="brand">
+        <a class="logo" href="#overview"
+          ><svg width="46" height="46" viewBox="0 0 40 40" aria-hidden="true">
+            <rect
+              x="3"
+              y="5"
+              width="34"
+              height="23"
+              rx="4"
+              fill="#fff"
+              stroke="#1D4FB8"
+              stroke-width="2.5" />
+            <path
+              d="M10 28l-2 8 9-8z"
+              fill="#fff"
+              stroke="#1D4FB8"
+              stroke-width="2.5"
+              stroke-linejoin="round" />
+            <circle cx="14" cy="17" r="3" fill="#E9A400" />
+            <rect x="20" y="14.5" width="11" height="5" rx="2.5" fill="#7FB0EE" /></svg
+          ><span
+            ><b>Teach4Real</b
+            ><small
+              >Developing students' judgment when using AI · featuring School Mode</small
+            ></span
+          ></a
+        >
+        <span class="badge"
+          >Aryn Davis &amp; Akari Yoshida · Teachers College, Columbia University</span
+        >
+      </div>
+      <nav class="tabs" aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#prototype">Prototype</a>
+        <a href="#mockups">Mockups</a>
+        <a href="#lesson">Lesson &amp; activities</a>
+        <a href="#objectives">Learning objectives</a>
+        <a href="#fundamentals">Design fundamentals</a>
+      </nav>
+    </header>
+
+    <main class="wrap">
+      <section class="page" id="pg-overview" aria-labelledby="ovh">
+        <div class="cols">
+          <div>
+            <h1 id="ovh">Teach4Real</h1>
+            <p class="lede">
+              Teach4Real is a proposed curriculum and AI interface for ninth-grade English classes.
+              We designed it around a problem we kept returning to: students can use AI to produce
+              an answer without necessarily understanding how that answer was reached.
+            </p>
+
+            <h2>The problem</h2>
+            <p>
+              For a student staring at a blank page, an AI-generated answer solves one immediate
+              problem: now there is something to submit. What it may not solve is the reason the
+              student was stuck in the first place. A student can turn in a convincing
+              interpretation of a reading and still be unsure which details support it or how to
+              explain the idea in their own words. From the teacher's perspective, the finished
+              response can hide more than it reveals.
+            </p>
+            <p>
+              Teach4Real grew out of that concern. We focused on ninth-grade English students who
+              turn to AI when they do not know how to begin a reading response. Instead of taking AI
+              away from the classroom entirely, Teach4Real incorporates it. The lesson asks students
+              to form an idea, compare it with another interpretation, and make a judgment based on
+              the text.
+            </p>
+
+            <h2>Meet Michael and Ms. Smith</h2>
+            <div style="display: flex; gap: 16px; align-items: flex-start">
+              <svg
+                width="72"
+                height="72"
+                viewBox="0 0 56 56"
+                aria-hidden="true"
+                style="
+                  flex: none;
+                  border: 3px solid #fff;
+                  outline: 1px solid var(--line);
+                  border-radius: 4px;
+                ">
+                <rect width="56" height="56" fill="#F7D36B" />
+                <circle cx="28" cy="28" r="17" fill="#E8742C" stroke="#7A3610" stroke-width="2" />
+                <path
+                  d="M11 28h34M28 11v34M16 16c7 6 7 18 0 24M40 16c-7 6-7 18 0 24"
+                  fill="none"
+                  stroke="#7A3610"
+                  stroke-width="2" />
+              </svg>
+              <div>
+                <p>
+                  We created <b>Michael</b> as a persona to keep the design focused on a specific
+                  student rather than an abstract "user." Michael is afraid of giving a wrong
+                  answer. When he gets stuck, he asks AI what he should write.
+                </p>
+                <p>
+                  His teacher, <b>Ms. Smith</b>, wants to know where the difficulty begins. There
+                  may be several reasons for Michael's hesitation. He may be confused by the
+                  vocabulary, misunderstand the prompt, or simply feel uncomfortable sharing an
+                  unfinished idea. The lesson therefore gives him more than one way to get started.
+                </p>
+              </div>
+            </div>
+
+            <h2>What we designed</h2>
+            <h3>1. A lesson built around a reading</h3>
+            <p>
+              The teacher will choose a reading already being used in class and build the activity
+              around it, so the lesson does not require an entirely separate unit. Students begin by
+              writing down their own response, even if it is incomplete. They discuss it with a
+              partner, compare their thinking with an AI-generated interpretation, and return to the
+              text for evidence.
+            </p>
+            <h3>2. School Mode, a hints-only AI interface</h3>
+            <p>
+              School Mode offers questions or hints when a student gets stuck during the class, but
+              the lesson ends with an exit ticket that students answer without assistance. It helps
+              students develop their ideas largely by questioning and repeating their wording back
+              to them, a technique used in early therapeutic chatbots like ELIZA. It only knows the
+              readings the teacher adds, and students do not have to use it.
+            </p>
+            <h3>3. A teacher view of student questions</h3>
+            <p>
+              Questions asked in School Mode are ungraded and are meant to show where the class
+              needs more support. Ms. Smith can read full conversations, grouped by theme and never
+              with names. Exit tickets do show names, because they are where students show how their
+              ideas developed. She can also assign a question about the reading, which comes with
+              its own hints. School Mode tells students what she can see, why she reads it, and what
+              she will do with it.
+            </p>
+            <h3>4. Activities for critical AI literacy</h3>
+            <p>
+              Short activities give students practice recognizing that an AI answer reflects only a
+              possible explanation, which they can question and revise using evidence from the text.
+            </p>
+
+            <h2>Lesson at a glance</h2>
+            <ol class="flow">
+              <li><b>Jot</b>An idea, detail, or question<span>before any AI</span></li>
+              <li><b>Talk</b>Share with a partner<span>rehearse first</span></li>
+              <li><b>Compare</b>Test an AI interpretation<span>back to the text</span></li>
+              <li><b>Hint</b>School Mode if stuck<span>optional</span></li>
+              <li><b>Exit ticket</b>New question, on your own<span>no AI · ungraded</span></li>
+            </ol>
+          </div>
+          <aside>
+            <div class="box">
+              <h3>Learning objectives</h3>
+              <ol>
+                <li><b>Development of ideas:</b> form an initial interpretation.</li>
+                <li><b>AI literacy:</b> evaluate an AI interpretation against the text.</li>
+                <li>
+                  <b>Further application of understanding:</b> answer a new question on your own and
+                  explain what changed.
+                </li>
+              </ol>
+              <p style="margin: 8px 0 0; font-size: 13px">
+                <a href="#objectives">Full objectives</a>
+              </p>
+            </div>
+            <div class="note">
+              Teach4Real has not been tested yet. Its success would ultimately depend on whether
+              students can still explain their reasoning once the AI support is gone.
+            </div>
+            <div class="note">
+              There is no AI model inside the prototype. School Mode picks each reply from a bank of
+              questions using keyword rules.
+            </div>
+            <div class="counter" id="counter" hidden>
+              <p>Visits since December 2026</p>
+              <div class="odo" role="img"></div>
+              <small
+                >Counted by <a href="https://abacus.jsn.cam">Abacus</a>, with no cookies.</small
+              >
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="page" id="pg-prototype" aria-labelledby="prh" hidden>
+        <h1 id="prh">Prototype</h1>
+        <p class="lede">
+          This is a working version of School Mode, set on a mid-2000s computer-lab PC. We suggest
+          logging on as Michael first to see what a student sees, then as Ms. Smith.
+        </p>
+        <div class="tries">
+          <div class="box">
+            <h3>As Michael: School Mode</h3>
+            <ol>
+              <li>
+                Ask your own question about the reading, like "why does tybalt want his rapier?"
+              </li>
+              <li>
+                Try the tools at the bottom: <b>I'm stuck</b>, <b>What does a word mean?</b>,
+                <b>I see it differently</b>, or a sentence starter.
+              </li>
+              <li>
+                Find the <b>Assignment from Ms. Smith</b> and click <b>Assignment hint</b>. These
+                hints help you understand the question and find evidence.
+              </li>
+              <li>
+                Share an idea ("I think…") and quote a line. School Mode checks the quote against
+                the reading.
+              </li>
+            </ol>
+          </div>
+          <div class="box">
+            <h3>As Michael: check AI, then exit ticket</h3>
+            <ol>
+              <li>Open <b>Check an AI answer</b> and click <b>Try an example answer</b>.</li>
+              <li>
+                Decide whether the reading supports each claim, and notice which quotes aren't in
+                it.
+              </li>
+              <li>
+                Open the <b>Exit ticket</b>. Hints are off, so you answer on your own, and Ms. Smith
+                sees it with your name.
+              </li>
+            </ol>
+          </div>
+          <div class="box">
+            <h3>As Ms. Smith</h3>
+            <ol>
+              <li>Choose <b>Log Off</b> from the Start menu, then pick Ms. Smith.</li>
+              <li>
+                Open <b>Readings</b> to add any text and short definitions for hard words. School
+                Mode only knows what's on this list.
+              </li>
+              <li>Open <b>Assignments</b> to give students a question about a reading.</li>
+              <li>
+                Open the <b>Class dashboard</b> to read conversations grouped by theme, without
+                names, and <b>Exit tickets</b> to see who has turned one in, read their answers, and
+                edit the questions.
+              </li>
+              <li>Open the <b>Question bank</b> to add your own questions.</li>
+            </ol>
+          </div>
+        </div>
+        <div class="frame">
+          <iframe
+            src="school-mode/index.html"
+            title="School Mode prototype on a lab computer"
+            loading="lazy"></iframe>
+        </div>
+        <p class="note" style="margin-top: 12px">
+          Ms. Smith sees conversations and exit tickets we made up, plus anything you do as Michael.
+          Nothing you type is saved or sent anywhere. The small labels under School Mode's replies
+          are only for this demonstration, to show what kind of question it's asking. We used Act 1
+          of <i>Romeo and Juliet</i> as the sample reading, but a teacher can add any text.
+        </p>
+      </section>
+
+      <section class="page" id="pg-mockups" aria-labelledby="mkh" hidden>
+        <h1 id="mkh">Mockups</h1>
+        <p class="lede">
+          We sketched School Mode on paper first, then made a wireframe, all before we built the
+          prototype.
+        </p>
+
+        <h2>Paper prototypes</h2>
+        <div class="papers">
+          <a href="mockups/paper-1.jpg" target="_blank" rel="noopener" style="--r: 0.602"
+            ><img
+              src="mockups/paper-1.jpg"
+              width="963"
+              height="1600"
+              loading="lazy"
+              alt="Handwritten notes. Data to collect: what questions students are asking, whether they use hints and which ones, exit ticket completion and responses, and how many hints are used on average. Key features: a chatbot interface with hints and support prompts, the reading somewhere on the page, a jot down or knowledge dump, a check AI assignment, exit tickets, and an anonymous teacher view."
+          /></a>
+          <a href="mockups/paper-2.jpg" target="_blank" rel="noopener" style="--r: 1.558"
+            ><img
+              src="mockups/paper-2.jpg"
+              width="1600"
+              height="1027"
+              loading="lazy"
+              alt="Sketch of the main interface: a chat window with a type here box, a hint button that opens a list of basic questions to get started, an upload readings button, the reading PDF, and a brain dump window to organize thoughts."
+          /></a>
+          <a href="mockups/paper-3.jpg" target="_blank" rel="noopener" style="--r: 1.7"
+            ><img
+              src="mockups/paper-3.jpg"
+              width="1600"
+              height="941"
+              loading="lazy"
+              alt="Two sketches. The exit ticket has two text questions, a reflection on the reading, the name the student is signed in as, and a submit button. Check AI answer shows what the AI said, asks for a source and what it actually says, and has a mini lesson on AI hallucination, reminders to double check, and a mistake counter."
+          /></a>
+          <a href="mockups/paper-4.jpg" target="_blank" rel="noopener" style="--r: 1.597"
+            ><img
+              src="mockups/paper-4.jpg"
+              width="1600"
+              height="1002"
+              loading="lazy"
+              alt="Two teacher sketches. The dashboard shows the questions students ask, grouped by theme, with average hints used, common starter questions, and full anonymized transcripts. The exit ticket creator sets how many questions to ask and the response type for each. A note says exit tickets are turned in with names."
+          /></a>
+        </div>
+
+        <h2>Screens and wireframes</h2>
+        <p>
+          Screens 1 to 4 follow Michael through one assignment on Act 1 of <i>Romeo and Juliet</i>,
+          and we designed them before the prototype too. Tab 5 is the original wireframe, and tab 6
+          is a clickable version we made from it later.
+        </p>
+        <div class="mtabs" role="group" aria-label="Choose a mockup" id="mtabs"></div>
+        <div class="mframe">
+          <iframe id="mframe" title="School Mode mockup" loading="lazy"></iframe>
+          <a id="mimg" href="mockups/digital-prototype.png" target="_blank" rel="noopener" hidden
+            ><img
+              src="mockups/digital-prototype.png"
+              width="1542"
+              height="1022"
+              loading="lazy"
+              alt="Original wireframe of School Mode: a dark chat window with a reply box, a panel on the right titled Reading for the week, a row of hint starters below the chat, and a box labeled Knowledge dump box. Opens full size in a new tab."
+          /></a>
+        </div>
+        <p style="font-size: 14px; margin: 10px 0 0" id="mcap"></p>
+      </section>
+
+      <section class="page" id="pg-lesson" aria-labelledby="leh" hidden>
+        <h1 id="leh">Lesson &amp; activities</h1>
+        <p class="lede">
+          Teach4Real brings guided AI use into a classroom activity that teachers can adapt to an
+          assigned reading. Eight short activities give students more practice questioning AI.
+        </p>
+
+        <h2>Proposed lesson flow</h2>
+        <ol class="steps">
+          <li>
+            <b>Choose the reading and question.</b> The teacher begins by choosing a short reading
+            and a question with more than one accepted answer. <span class="tag">Teacher prep</span>
+          </li>
+          <li>
+            <b>Jot first.</b> Before seeing an AI response, students jot down an idea, a detail they
+            noticed, or something they do not understand from the reading. If they are not ready to
+            make a claim, they can start with a question. The point is not to force a finalized
+            answer immediately, but to make sure students are able to grapple with their own
+            thinking first. <span class="tag">Objective 1</span>
+          </li>
+          <li>
+            <b>Talk with a partner.</b> Next, the students discuss their responses with a partner
+            and ask each other which line made them think that. <span class="tag">Objective 1</span>
+          </li>
+          <li>
+            <b>Compare with an AI interpretation.</b> Students look for a claim, assumption, or
+            omission in an AI answer about the reading, then go back to the text to test it.
+            <span class="tag">Objective 2</span>
+          </li>
+          <li>
+            <b>Use School Mode if stuck.</b> The class then gets an opportunity to use School Mode
+            if they need a hint to construct an answer. The students do not have to use AI. They ask
+            their own question about the reading, then choose the help they need. "I'm stuck" gives
+            them a smaller question and then up to three hints. "What does a word mean?" gives them
+            Ms. Smith's definition, if she added one, and shows where the word appears. They can
+            also say "I see it differently" or use a sentence starter.
+            <span class="tag">Objectives 1–2</span>
+          </li>
+          <li>
+            <b>Exit ticket, on your own.</b> At the end, students answer a new question about the
+            text on their own and explain whether they kept or changed their idea. This response is
+            ungraded and only functions as a way for teachers to check in on student learning.
+            <span class="tag">Objective 3</span>
+          </li>
+        </ol>
+
+        <h2>What a hint looks like</h2>
+        <p>
+          Michael might write that a character trusts her brother because she hands him a letter.
+          Instead of correcting him, School Mode asks what she requests immediately afterward.
+          Michael returns to the passage and notices that she asks her brother to open the letter in
+          front of her. That detail may complicate his original idea about trust. A follow-up prompt
+          asks him to explain whether the new detail changed his interpretation of the relationship
+          between the character and her brother. If he is still stuck, Michael can ask to see a
+          relevant passage or use a sentence starter to get him started. As he begins to explain his
+          thinking, the prompts become less specific.
+        </p>
+        <p class="note">
+          School Mode would also need to ask students to explain unexpected answers rather than
+          treating them as mistakes immediately. In the prototype, School Mode asks students to
+          explain an idea that shares no words with the reading, and they can also choose "I see it
+          differently."
+        </p>
+
+        <h2>Critical AI literacy activities</h2>
+        <p>
+          Teachers can use these during the "compare" step of the lesson or spread them over a few
+          class periods. For activities 4–6, students can paste any AI answer into the prototype's
+          <b>Check an AI answer</b> program.
+        </p>
+
+        <div class="stage">
+          <h3>Think first</h3>
+          <span>Your own idea before any AI answer.</span>
+        </div>
+        <div class="acts">
+          <article class="act" style="--c: #1d4fb8">
+            <h4>1. Jot before you ask<small>5 min · School Mode: My jot</small></h4>
+            <div>
+              <p>Write one idea, detail, or question about the reading before opening any AI.</p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>1 · Development of ideas</dd>
+                <dt>Students make</dt>
+                <dd>A one- or two-sentence jot</dd>
+              </dl>
+            </div>
+          </article>
+          <article class="act" style="--c: #1d4fb8">
+            <h4>2. Dig deeper<small>10–15 min · School Mode</small></h4>
+            <div>
+              <p>
+                Talk through your jot with School Mode, which answers with questions that help you
+                develop your idea.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>1 · Development of ideas</dd>
+                <dt>Students make</dt>
+                <dd>A stronger idea backed by a line from the text</dd>
+              </dl>
+            </div>
+          </article>
+          <article class="act" style="--c: #1d4fb8">
+            <h4>3. Try it on a partner<small>5 min · offline</small></h4>
+            <div>
+              <p>
+                Read your idea to a partner, who asks "What line made you think that?" Then swap.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>1 · Development of ideas</dd>
+                <dt>Students make</dt>
+                <dd>A rehearsed idea</dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+        <div class="stage">
+          <h3>Check the AI</h3>
+          <span>An AI answer is only one possible interpretation.</span>
+        </div>
+        <div class="acts">
+          <article class="act" style="--c: #c0451f">
+            <h4>4. Fact-check the answer<small>10 min · School Mode: Check an AI answer</small></h4>
+            <div>
+              <p>
+                Paste an AI answer about the reading. School Mode splits it into claims. You decide
+                whether each one is supported and find the line that proves it.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>2 · AI literacy</dd>
+                <dt>Students make</dt>
+                <dd>A verdict and quoted line for each claim</dd>
+              </dl>
+            </div>
+          </article>
+          <article class="act" style="--c: #c0451f">
+            <h4>5. Real or fake quote?<small>10 min · School Mode: Check an AI answer</small></h4>
+            <div>
+              <p>
+                School Mode checks every quote in an AI answer word for word against the reading. If
+                it finds the quote, check that the right character said it. If it doesn't, try to
+                work out where the quote came from.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>2 · AI literacy</dd>
+                <dt>Students make</dt>
+                <dd>The right speaker and scene, or "not in the text"</dd>
+              </dl>
+            </div>
+          </article>
+          <article class="act" style="--c: #c0451f">
+            <h4>6. Trick the bot<small>10–15 min · any AI tool + Check an AI answer</small></h4>
+            <div>
+              <p>
+                Ask an AI tool questions about the reading that you already know how to check.
+                Decide whether you trust each answer, then check it in School Mode and explain it in
+                your own words. Some of the answers will probably be right.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>2 · AI literacy</dd>
+                <dt>Students make</dt>
+                <dd>"It said ___, but the text shows ___, so I think ___"</dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+        <div class="stage">
+          <h3>Decide for yourself</h3>
+          <span>Question the AI, then question yourself.</span>
+        </div>
+        <div class="acts">
+          <article class="act" style="--c: #3b8f2e">
+            <h4>7. Where might it be wrong?<small>10 min · discussion</small></h4>
+            <div>
+              <p>
+                Talk about where an AI interpretation might be wrong or uncertain, what it leaves
+                out, and whose reading it reflects. Then ask yourself whether AI is extending what
+                you can do here or only making it look like you understand.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>2 · AI literacy</dd>
+                <dt>Students make</dt>
+                <dd>Notes on a claim, an assumption, and an omission</dd>
+              </dl>
+            </div>
+          </article>
+          <article class="act" style="--c: #3b8f2e">
+            <h4>8. Exit ticket on your own<small>5–10 min · School Mode: Exit ticket</small></h4>
+            <div>
+              <p>
+                With hints off, answer a new question about the reading and support it with
+                evidence. Then explain whether you kept or changed your idea, and why.
+              </p>
+              <dl>
+                <dt>Objective</dt>
+                <dd>3 · Further application of understanding</dd>
+                <dt>Students make</dt>
+                <dd>An independent, evidence-based response</dd>
+              </dl>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="page" id="pg-objectives" aria-labelledby="obh" hidden>
+        <h1 id="obh">Learning objectives</h1>
+        <p class="lede">
+          Three objectives, one for each point in the lesson: before AI, with AI, and after the AI
+          support is removed.
+        </p>
+        <div class="objs">
+          <div class="obj" style="--c: #1d4fb8">
+            <h3>1 · Development of ideas<small>Form an initial interpretation</small></h3>
+            <div>
+              <p class="stmt">
+                Before viewing any AI response, students will write an initial interpretation,
+                observation, or question about the reading that refers to at least one specific
+                detail in the text.
+              </p>
+              <ul>
+                <li>If students are not ready to make a claim, they can start with a question.</li>
+                <li>We'd see it in the jot and the partner talk.</li>
+                <li>Draws on Freire and on Shaw &amp; Nave.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="obj" style="--c: #c0451f">
+            <h3>2 · AI literacy<small>Evaluate an AI interpretation</small></h3>
+            <div>
+              <p class="stmt">
+                Students will evaluate an AI-generated interpretation by identifying one claim,
+                assumption, or omission and judging whether the text supports it, citing evidence.
+              </p>
+              <ul>
+                <li>
+                  An AI answer reflects only a possible explanation, which students can question and
+                  revise.
+                </li>
+                <li>We'd see it in their verdicts and notes from Check an AI answer.</li>
+                <li>
+                  Draws on Kellner &amp; Share, Rapanta et al., and the Critical AI Literacy
+                  framework.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="obj" style="--c: #3b8f2e">
+            <h3>3 · Further application of understanding<small>Reason independently</small></h3>
+            <div>
+              <p class="stmt">
+                Without AI support, students will answer a new question about the reading using text
+                evidence, and explain whether and why they kept or revised their interpretation.
+              </p>
+              <ul>
+                <li>
+                  This shows whether students can still explain their reasoning once the AI support
+                  is gone.
+                </li>
+                <li>We'd see it in the independent exit ticket.</li>
+                <li>Draws on Bastani et al. and on van de Pol et al.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <h2>Objectives, activities, and evidence</h2>
+        <p>
+          None of this is graded. The evidence comes from what students write and say as they work.
+        </p>
+        <div class="scroll">
+          <table class="stack">
+            <thead>
+              <tr>
+                <th>Objective</th>
+                <th>Lesson step</th>
+                <th>School Mode feature</th>
+                <th>Evidence</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1 · Development of ideas</td>
+                <td>Jot first; talk with a partner</td>
+                <td>
+                  Student-started questions; My jot; help buttons; questions that repeat the
+                  student's words back
+                </td>
+                <td>Jot; partner notes</td>
+              </tr>
+              <tr>
+                <td>2 · AI literacy</td>
+                <td>Compare with an AI interpretation</td>
+                <td>
+                  Check an AI answer (claims, quote checks); "Use" a line; "I see it differently"
+                </td>
+                <td>Verdicts with quoted lines; notes on claims, assumptions, and omissions</td>
+              </tr>
+              <tr>
+                <td>3 · Further application of understanding</td>
+                <td>Exit ticket on your own</td>
+                <td>Exit ticket with hints turned off</td>
+                <td>Independent answer with evidence; "kept or changed" explanation</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="page" id="pg-fundamentals" aria-labelledby="fuh" hidden>
+        <h1 id="fuh">Design fundamentals</h1>
+        <p class="lede">
+          Our research on AI reliance, scaffolding, and critical literacy shaped the design of our
+          prototype. While this project explores how AI can be used meaningfully in education, it
+          also raises questions about equity, teacher workload, and privacy, especially if teachers
+          can see what students ask the system.
+        </p>
+
+        <h2>Research foundations</h2>
+        <div class="princ">
+          <div class="box">
+            <h3>Structured vs. unstructured AI use</h3>
+            <p>
+              Assadi Shalmani et al. (2026) reviewed 66 sources on generative AI and critical
+              thinking in education. Their review suggests that students' ability to think
+              critically depends heavily on what they are asked to do and how they interact with AI.
+              When AI use is unstructured, students may become reliant on AI to do the thinking for
+              them, which they refer to as cognitive offloading. Alternatively, when an activity
+              requires students to question and evaluate an AI response, AI can support analysis.
+              This distinction became central to our design.
+            </p>
+            <p>
+              <b>In the design:</b> students do not simply receive an answer; they have to show what
+              they think about the reading activity and why.
+            </p>
+            <p class="src">Assadi Shalmani et al., 2026</p>
+          </div>
+          <div class="box">
+            <h3>What happens when the tool is gone</h3>
+            <p>
+              Bastani et al. (2025) helped us think about what happens after the tool is taken away.
+              Their study involved nearly 1,000 high school mathematics students in Turkey. On an
+              exam without assistance, students who had used the standard chat tool scored about 17%
+              lower than the group that had practiced without AI. Students who used the guided AI
+              tutor performed similarly to those who practiced without AI. Although mathematics
+              practice is different from literary interpretation, the study supports two choices in
+              Teach4Real.
+            </p>
+            <p>
+              <b>In the design:</b> teachers prepare the guidance, and students complete a final
+              task independently.
+            </p>
+            <p class="src">Bastani et al., 2025</p>
+          </div>
+          <div class="box">
+            <h3>Cognitive surrender</h3>
+            <p>
+              Shaw and Nave (2026) use this term to describe what happens when people accept an AI
+              response without seriously evaluating it and allow the response to replace their own
+              reasoning. As their paper is a preprint and has not been peer-reviewed, we treat the
+              term as a useful but still developing concept. It also reminds us not to assume that
+              agreement with AI is always passive. A student might agree after carefully checking
+              the evidence.
+            </p>
+            <p>
+              <b>In the design:</b> the important question is whether the student can explain that
+              decision and reach the same conclusion independently once the support is taken away.
+            </p>
+            <p class="src">Shaw &amp; Nave, 2026</p>
+          </div>
+          <div class="box">
+            <h3>Banking education and dialogue</h3>
+            <p>
+              In Freire's (1970) banking model, students receive and reproduce knowledge given to
+              them by an authority. An AI interpretation can take on that role when a student
+              assumes it must be the answer the teacher wants. If students are expected to question
+              AI, they must also be allowed to question the interpretation built into the lesson.
+            </p>
+            <p>
+              <b>In the design:</b> Teach4Real starts with the student's own observations and
+              includes discussion before a final response is written by the student.
+            </p>
+            <p class="src">Freire, 1970</p>
+          </div>
+          <div class="box">
+            <h3>Scaffolding that responds and fades</h3>
+            <p>
+              Van de Pol et al. (2010) describe scaffolding as support that responds to what a
+              learner understands, decreases as the learner makes progress, and gradually returns
+              responsibility to the learner. We draw from Vygotsky's (1978) zone of proximal
+              development, the gap between the knowledge students currently have and the knowledge
+              they can obtain with some help. A student who does not understand the passage needs
+              different help from a student who understands it but cannot connect a detail to a
+              larger claim.
+            </p>
+            <p>
+              <b>In the design:</b> students choose the kind of help they need. They get up to three
+              hints per question, and the hints start out less specific as they explain more of
+              their own ideas. There are none on the exit ticket.
+            </p>
+            <p class="src">Vygotsky, 1978; van de Pol et al., 2010</p>
+          </div>
+          <div class="box">
+            <h3>From critical media literacy to critical AI literacy</h3>
+            <p>
+              Kellner and Share (2007) emphasize examining representation and power in media
+              messages, such as who is in power and what is being left out, while Rapanta et al.
+              (2025) consider how these concerns apply to generative AI. With the Critical AI
+              Literacy framework, we encourage students to ask AI chatbots, "Where might you be
+              wrong or uncertain in this response?" and question themselves, "Is this a task AI
+              extends my capacity for, or simulates competence?"
+            </p>
+            <p>
+              <b>In the design:</b> students examine how an AI response relates to the reading in
+              Check an AI answer.
+            </p>
+            <p class="src">
+              Kellner &amp; Share, 2007; Rapanta et al., 2025; Critical AI Literacy framework
+            </p>
+          </div>
+          <div class="box">
+            <h3>Questions that hand thinking back</h3>
+            <p>
+              In early therapeutic chatbots like ELIZA, prompts are matched with keywords, and
+              responses are generated based on rules relating to those keywords (Weizenbaum, 1966).
+              The key here is that the responses are largely questions to get the user to elaborate
+              more on their ideas themselves, rather than plain answers or even leading questions to
+              persuade a user in a certain direction. This moves from a primarily transactional
+              relationship to one with a shared human-AI goal of deepening student thinking, as
+              those terms are defined by Cukurova (2026).
+            </p>
+            <p>
+              <b>In the design:</b> School Mode allows users to create their own knowledge, rather
+              than generating it for them.
+            </p>
+            <p class="src">Weizenbaum, 1966; Cukurova, 2026</p>
+          </div>
+          <div class="box">
+            <h3>Power in artifacts and data</h3>
+            <p>
+              Winner (1980) made us think more carefully about the power built into even a simple
+              hint. His argument that artifacts can embody authority applies when School Mode
+              directs Michael's attention to a specific passage. Watters's (2019) critique of data
+              collection in education made us especially cautious about teacher visibility.
+            </p>
+            <p>
+              <b>In the design:</b> School Mode asks students to explain unexpected answers, and the
+              teacher view never shows names with School Mode conversations. Only exit tickets have
+              names.
+            </p>
+            <p class="src">Winner, 1980; Watters, 2019</p>
+          </div>
+        </div>
+
+        <h2>Similar tools</h2>
+        <p>
+          A similar product that inspired this design in particular was the learning modes in other
+          AI products, like Khanmigo. Teach4Real pairs its interface with a lesson that ends in
+          independent work, and teachers can see the question bank and add to it.
+        </p>
+
+        <h2>From idea to feature</h2>
+        <div class="scroll">
+          <table class="stack">
+            <thead>
+              <tr>
+                <th>Idea</th>
+                <th>In School Mode</th>
+                <th>In the lesson</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Start from your own thinking</td>
+                <td>
+                  Students start every conversation; asking for the answer gets a question back
+                </td>
+                <td>Jot and partner talk before any AI</td>
+              </tr>
+              <tr>
+                <td>Support that responds and fades</td>
+                <td>
+                  Student-chosen help, hints that get less specific as students explain their ideas,
+                  and separate hints for assignments
+                </td>
+                <td>Exit ticket with hints off</td>
+              </tr>
+              <tr>
+                <td>AI as one possible reading</td>
+                <td>Check an AI answer; "I see it differently"</td>
+                <td>Compare with an AI interpretation</td>
+              </tr>
+              <tr>
+                <td>See where the class needs support</td>
+                <td>Teacher view groups School Mode conversations by theme, without names</td>
+                <td>Exit tickets show names, so teachers can see who needs support</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Ethics, equity, and social justice</h2>
+        <p>
+          Teach4Real asks students to pay attention to the perspective inside an AI-generated
+          answer, not only whether the answer is correct or sounds convincing. We also have to turn
+          those same questions back on our own design.
+        </p>
+        <ul>
+          <li>
+            <b>Whose interpretation?</b> School Mode could keep directing students toward the answer
+            the teacher already prefers; however, Freire (1970) and Winner (1980) both helped us see
+            that offering "guidance" does not automatically give students agency. Students need a
+            real option to challenge a prompt, ask for a different kind of help, or explain why they
+            disagree with the teacher's interpretation.
+          </li>
+          <li>
+            <b>Support that fits each student.</b> For us, equity is not only about whether everyone
+            has access to School Mode. It also depends on whether the support is actually useful to
+            each individual student. A student who is unfamiliar with the vocabulary may need a
+            definition before discussing a character's motivation. Another student may understand
+            the passage but struggle to turn an idea into a sentence.
+          </li>
+          <li>
+            <b>What the teacher sees.</b> Some students may welcome a private-looking space where
+            they can show exactly what they do not understand. Others may hold back because they
+            worry that their questions will change how the teacher sees their ability. School Mode
+            conversations have no names for this reason, though a student's own words may still give
+            away who they are. They need to know why the information is being collected and what the
+            teacher will do with it. The teacher's actions would then have to match that promise.
+          </li>
+          <li>
+            <b>Who shows up in the data.</b> Students who are comfortable asking for help may appear
+            more often in the data, while students who stay quiet or uncomfortable using School Mode
+            due to teacher visibility may remain invisible. Teachers should not treat the number or
+            type of questions as a complete measure of effort or understanding.
+          </li>
+        </ul>
+
+        <h2>Limitations and evaluation</h2>
+        <p>
+          There are several ways School Mode could fail. It could misunderstand a passage, offer a
+          hint that does not address the student's problem, or reveal so much that the student no
+          longer has to reason through the question. Students might also get too attached to School
+          Mode and rely on a prompt every time they feel uncertain. Preventing these problems would
+          require teacher review and intervention, which adds to the workload the tool is supposed
+          to support.
+        </p>
+        <p>
+          Since Teach4Real has not been tested, our evaluation would begin with a small pilot.
+          Following the logic of Bastani et al. (2025), we would focus on what students can do after
+          the assistance is removed in their exit ticket, and eventually their end of unit exam. We
+          would also ask students whether the prompts made sense and whether knowing what the
+          teacher could see changed the questions they were willing to ask. Teachers could report
+          how much preparation the lesson required and whether the student interactions gave them
+          useful information.
+        </p>
+        <p>
+          At this stage, we cannot say that Teach4Real improves reasoning, confidence, or
+          participation. A pilot would help us find out where the prompts support students, where
+          they create new frustration, and which parts of the design need to change.
+        </p>
+
+        <h2>References</h2>
+        <ol class="refs">
+          <li>
+            Assadi Shalmani, M., et al. (2026). Survey of the impacts of generative artificial
+            intelligence on critical thinking development in education. <i>Discover Psychology.</i>
+          </li>
+          <li>
+            Bastani, H., Bastani, O., Sungu, A., Ge, H., Kabakcı, Ö., &amp; Mariman, R. (2025).
+            Generative AI without guardrails can harm learning: Evidence from high school
+            mathematics. <i>PNAS, 122</i>(26).
+          </li>
+          <li>
+            Critical AI Literacy: A framework for human agency. (n.d.).
+            <a href="https://critical-ai-literacy.com/">critical-ai-literacy.com</a>
+          </li>
+          <li>
+            Cukurova, M. (2026). What do you mean by human-AI collaboration: Prerequisite functions
+            and the affordances needed to achieve it.
+            <a href="https://arxiv.org/pdf/2606.15509">arXiv</a>
+          </li>
+          <li>
+            Freire, P. (1970). <i>Pedagogy of the oppressed</i> (M. B. Ramos, Trans.). Herder and
+            Herder.
+          </li>
+          <li>
+            Kellner, D., &amp; Share, J. (2007). Critical media literacy is not an option.
+            <i>Learning Inquiry, 1</i>(1), 59–69.
+          </li>
+          <li>
+            Rapanta, C., et al. (2025). Critical GenAI literacy: Postdigital configurations.
+            <i>Postdigital Science and Education, 7</i>, 1296–1333.
+          </li>
+          <li>
+            Shaw, S. D., &amp; Nave, G. (2026). Thinking—fast, slow, and artificial: How AI is
+            reshaping human reasoning and the rise of cognitive surrender [Preprint]. PsyArXiv.
+          </li>
+          <li>
+            van de Pol, J., Volman, M., &amp; Beishuizen, J. (2010). Scaffolding in teacher–student
+            interaction: A decade of research. <i>Educational Psychology Review, 22</i>(3), 271–296.
+          </li>
+          <li>Vygotsky, L. S. (1978). <i>Mind in society.</i> Harvard University Press.</li>
+          <li>
+            Watters, A. (2019, August 28). Education technology and the age of surveillance
+            capitalism. <i>Hack Education.</i>
+          </li>
+          <li>
+            Weizenbaum, J. (1966). ELIZA—A computer program for the study of natural language
+            communication between man and machine. <i>Communications of the ACM, 9</i>(1), 36–45.
+          </li>
+          <li>Winner, L. (1980). Do artifacts have politics? <i>Daedalus, 109</i>(1), 121–136.</li>
+        </ol>
+      </section>
+    </main>
+    <footer class="wrap foot">
+      Teach4Real · Aryn Davis and Akari Yoshida · Teachers College, Columbia University · Prototype
+      only: no AI model, no student data collected.
+    </footer>
+
+    <script src="js/site.js"></script>
+    <script src="js/counter.js"></script>
+  </body>
+</html>

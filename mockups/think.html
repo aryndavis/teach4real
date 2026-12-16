@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Mode: Think first</title>
+    <meta
+      name="description"
+      content="An earlier static mockup screen of School Mode, a hints-only AI study helper, from a ninth-grade Romeo and Juliet lesson." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&amp;family=Libre+Franklin:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f5f0;
+      }
+
+      a {
+        color: #2443c4;
+      }
+
+      a:hover {
+        color: #16298a;
+      }
+
+      .chip {
+        font: inherit;
+        font-size: 15px;
+        padding: 10px 14px;
+        min-height: 44px;
+        border-radius: 999px;
+        border: 1.5px solid #c9ccd6;
+        background: #ffffff;
+        color: #1b1f2a;
+        cursor: pointer;
+      }
+
+      .chip:hover {
+        border-color: #2443c4;
+      }
+
+      .h {
+        font-family: Besley, Georgia, serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        min-height: 860px;
+        box-sizing: border-box;
+        background: #f6f5f0;
+        font-family: 'Libre Franklin', Arial, sans-serif;
+        color: #1b1f2a;
+        display: flex;
+        flex-direction: column;
+      ">
+      <header
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+          padding: 16px 28px;
+          background: #ffffff;
+          border-bottom: 1px solid #e2e3e8;
+        ">
+        <div style="display: flex; align-items: center; gap: 10px">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#2443C4"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+          </svg>
+          <span class="h" style="font-size: 20px; font-weight: 700">School Mode</span>
+        </div>
+        <span
+          style="
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: #e6ecff;
+            color: #1c3399;
+            font-size: 14px;
+            font-weight: 700;
+          "
+          ><span style="width: 8px; height: 8px; border-radius: 50%; background: #2443c4"></span>On
+          · hints only · set by Ms. Smith</span
+        >
+        <div style="flex: 1 1 200px"></div>
+        <span style="font-size: 15px; color: #4f5566"
+          >English 9 · Period 3 ·
+          <strong style="color: #1b1f2a">Romeo and Juliet, Act 1 paragraph</strong></span
+        >
+      </header>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          gap: 24px;
+          padding: 24px 28px;
+          flex: 1 1 auto;
+          max-width: 1400px;
+          width: 100%;
+          box-sizing: border-box;
+          margin: 0 auto;
+        ">
+        <main
+          style="
+            flex: 999 1 560px;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            background: #ffffff;
+            border: 1px solid #e2e3e8;
+            border-radius: 20px;
+            padding: 24px;
+          ">
+          <div
+            style="
+              align-self: flex-end;
+              max-width: 75%;
+              background: #1b1f2a;
+              color: #ffffff;
+              padding: 14px 18px;
+              border-radius: 18px 18px 4px 18px;
+              font-size: 17px;
+              line-height: 1.45;
+            ">
+            what's the theme of romeo and juliet act 1? i need it for my paragraph
+          </div>
+
+          <div style="display: flex; gap: 12px; max-width: 85%">
+            <div
+              style="
+                flex: 0 0 36px;
+                height: 36px;
+                border-radius: 50%;
+                background: #e6ecff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              ">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2443C4"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+                <path d="M10 22h4"></path>
+              </svg>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 12px">
+              <div
+                style="
+                  background: #f1f3f9;
+                  padding: 14px 18px;
+                  border-radius: 4px 18px 18px 18px;
+                  font-size: 17px;
+                  line-height: 1.5;
+                ">
+                I won't hand you a theme. That part is your call, and you probably have a start
+                already.
+                <strong>What's one thing in Act 1 that surprised you or bugged you?</strong>
+              </div>
+              <div style="display: flex; flex-wrap: wrap; gap: 8px">
+                <button class="chip">I have an idea</button>
+                <button class="chip">I'm stuck, give me a small hint</button>
+              </div>
+            </div>
+          </div>
+
+          <div
+            style="
+              align-self: flex-end;
+              max-width: 75%;
+              background: #1b1f2a;
+              color: #ffffff;
+              padding: 14px 18px;
+              border-radius: 18px 18px 4px 18px;
+              font-size: 17px;
+              line-height: 1.45;
+            ">
+            idk… they fall in love really fast?
+          </div>
+
+          <div style="display: flex; gap: 12px; max-width: 85%">
+            <div
+              style="
+                flex: 0 0 36px;
+                height: 36px;
+                border-radius: 50%;
+                background: #e6ecff;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+              ">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#2443C4"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+                <path d="M10 22h4"></path>
+              </svg>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 12px">
+              <div
+                style="
+                  background: #f1f3f9;
+                  padding: 14px 18px;
+                  border-radius: 4px 18px 18px 18px;
+                  font-size: 17px;
+                  line-height: 1.5;
+                ">
+                That's a real observation, not an "idk." Hold onto it.
+              </div>
+              <div
+                style="
+                  background: #fff4e8;
+                  border: 1.5px solid #f2c79b;
+                  padding: 16px 18px;
+                  border-radius: 16px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 10px;
+                ">
+                <div
+                  style="
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    gap: 12px;
+                    flex-wrap: wrap;
+                  ">
+                  <span
+                    class="h"
+                    style="
+                      font-size: 14px;
+                      font-weight: 600;
+                      color: #8a3d06;
+                      letter-spacing: 0.02em;
+                    "
+                    >HINT 1 OF 3 · SMALL NUDGE</span
+                  >
+                  <span style="display: flex; gap: 5px" aria-label="1 of 3 hints used" role="img"
+                    ><span
+                      style="
+                        width: 22px;
+                        height: 6px;
+                        border-radius: 3px;
+                        background: #d9772e;
+                      "></span
+                    ><span
+                      style="
+                        width: 22px;
+                        height: 6px;
+                        border-radius: 3px;
+                        background: #f2d6bb;
+                      "></span
+                    ><span
+                      style="
+                        width: 22px;
+                        height: 6px;
+                        border-radius: 3px;
+                        background: #f2d6bb;
+                      "></span
+                  ></span>
+                </div>
+                <div style="font-size: 17px; line-height: 1.5">
+                  Look at Act 1, Scene 5. A few scenes earlier, Romeo was heartbroken over Rosaline.
+                  Then he sees Juliet and asks, <em>"Did my heart love till now?"</em> What does
+                  that make you think about <strong>how</strong> Romeo loves?
+                </div>
+                <a href="#" style="font-size: 15px; font-weight: 700"
+                  >Open the reading at Act 1, Scene 5 →</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div style="flex: 1 1 auto"></div>
+
+          <div
+            style="
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+              border-top: 1px solid #e2e3e8;
+              padding-top: 16px;
+            ">
+            <label for="msg" style="font-size: 14px; color: #4f5566"
+              >Try your idea in your own words first. School Mode will ask a follow-up, not write it
+              for you.</label
+            >
+            <div style="display: flex; gap: 10px; flex-wrap: wrap">
+              <input
+                id="msg"
+                type="text"
+                placeholder="I think Act 1 is showing…"
+                style="
+                  flex: 1 1 280px;
+                  min-height: 48px;
+                  box-sizing: border-box;
+                  padding: 0 16px;
+                  border-radius: 12px;
+                  border: 1.5px solid #c9ccd6;
+                  font: inherit;
+                  font-size: 16px;
+                " />
+              <button class="chip" style="border-radius: 12px">Next hint</button>
+              <button class="chip" style="border-radius: 12px">Check AI's answer</button>
+              <button
+                style="
+                  min-height: 48px;
+                  padding: 0 22px;
+                  border-radius: 12px;
+                  border: none;
+                  background: #2443c4;
+                  color: #ffffff;
+                  font: inherit;
+                  font-size: 16px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                Send
+              </button>
+            </div>
+          </div>
+        </main>
+
+        <aside style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 12px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px">Today's steps</h2>
+            <ol
+              style="
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                font-size: 16px;
+              ">
+              <li style="display: flex; gap: 10px; align-items: center">
+                <span
+                  style="
+                    width: 26px;
+                    height: 26px;
+                    border-radius: 50%;
+                    background: #2443c4;
+                    color: #ffffff;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 14px;
+                    font-weight: 700;
+                  "
+                  >1</span
+                ><strong>Jot an idea</strong><span style="color: #4f5566">· now</span>
+              </li>
+              <li style="display: flex; gap: 10px; align-items: center">
+                <span
+                  style="
+                    width: 26px;
+                    height: 26px;
+                    border-radius: 50%;
+                    border: 1.5px solid #c9ccd6;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 14px;
+                  "
+                  >2</span
+                >Talk it over with a partner
+              </li>
+              <li style="display: flex; gap: 10px; align-items: center">
+                <span
+                  style="
+                    width: 26px;
+                    height: 26px;
+                    border-radius: 50%;
+                    border: 1.5px solid #c9ccd6;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 14px;
+                  "
+                  >3</span
+                >Check AI against the reading
+              </li>
+              <li style="display: flex; gap: 10px; align-items: center">
+                <span
+                  style="
+                    width: 26px;
+                    height: 26px;
+                    border-radius: 50%;
+                    border: 1.5px solid #c9ccd6;
+                    display: inline-flex;
+                    align-items: center;
+                    justify-content: center;
+                    font-size: 14px;
+                  "
+                  >4</span
+                >Exit ticket (not graded)
+              </li>
+            </ol>
+            <p
+              style="
+                margin: 0;
+                padding-top: 10px;
+                border-top: 1px solid #ecedf1;
+                font-size: 14px;
+                line-height: 1.45;
+                color: #4f5566;
+              ">
+              Hints are optional. Your own idea is what counts, even if it changes along the way.
+            </p>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 12px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px">My jot</h2>
+            <p style="margin: 0; font-size: 14px; color: #4f5566">
+              Only you see this until you choose to share.
+            </p>
+            <label for="jot" style="position: absolute; left: -9999px">My jot</label>
+            <textarea
+              id="jot"
+              rows="4"
+              style="
+                font: inherit;
+                font-size: 16px;
+                line-height: 1.5;
+                padding: 12px;
+                border-radius: 12px;
+                border: 1.5px solid #c9ccd6;
+                resize: vertical;
+              ">
+They fall in love super fast. Maybe it's saying love at first sight is kind of risky?</textarea>
+            <div style="font-size: 14px; color: #4f5566">Need a starter?</div>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <button class="chip">I noticed…</button>
+              <button class="chip">This makes me think…</button>
+              <button class="chip">I'm not sure, but…</button>
+            </div>
+          </section>
+
+          <section
+            style="
+              background: #e6ecff;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 8px;
+            ">
+            <div style="display: flex; align-items: center; gap: 8px">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#1C3399"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+              <h2 class="h" style="margin: 0; font-size: 18px; color: #1c3399">
+                Up next: turn and talk
+              </h2>
+            </div>
+            <p style="margin: 0; font-size: 16px; line-height: 1.5">
+              Read your jot to your partner. Then ask them:
+              <strong>"What line made you think that?"</strong>
+            </p>
+            <span style="font-size: 14px; color: #1c3399; font-weight: 700">4 minutes</span>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>

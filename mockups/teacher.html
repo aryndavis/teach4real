@@ -1,0 +1,888 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Mode: Teacher lesson setup</title>
+    <meta
+      name="description"
+      content="An earlier static mockup screen of School Mode, a hints-only AI study helper, from a ninth-grade Romeo and Juliet lesson." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&amp;family=Libre+Franklin:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f5f0;
+      }
+
+      a {
+        color: #2443c4;
+      }
+
+      a:hover {
+        color: #16298a;
+      }
+
+      .h {
+        font-family: Besley, Georgia, serif;
+      }
+
+      .tg {
+        width: 48px;
+        height: 28px;
+        border-radius: 999px;
+        border: none;
+        background: #2443c4;
+        position: relative;
+        cursor: pointer;
+        flex: 0 0 48px;
+      }
+
+      .tg span {
+        position: absolute;
+        top: 4px;
+        right: 4px;
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: #ffffff;
+      }
+
+      .row {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 12px 0;
+        border-top: 1px solid #ecedf1;
+        font-size: 16px;
+      }
+
+      .nav {
+        display: block;
+        padding: 12px 14px;
+        border-radius: 12px;
+        text-decoration: none;
+        color: #1b1f2a;
+        font-size: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        min-height: 900px;
+        box-sizing: border-box;
+        background: #f6f5f0;
+        font-family: 'Libre Franklin', Arial, sans-serif;
+        color: #1b1f2a;
+        display: flex;
+        flex-direction: column;
+      ">
+      <header
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+          padding: 16px 28px;
+          background: #1b1f2a;
+          color: #ffffff;
+        ">
+        <div style="display: flex; align-items: center; gap: 10px">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#AFC0FF"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+          </svg>
+          <span class="h" style="font-size: 20px; font-weight: 700"
+            >School Mode <span style="font-weight: 500; color: #c9d3ff">for Teachers</span></span
+          >
+        </div>
+        <div style="flex: 1 1 200px"></div>
+        <span style="font-size: 15px; color: #dadde6">Ms. Smith · English 9, Period 3</span>
+      </header>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          gap: 24px;
+          padding: 24px 28px;
+          max-width: 1440px;
+          width: 100%;
+          box-sizing: border-box;
+          margin: 0 auto;
+        ">
+        <nav
+          aria-label="Teacher menu"
+          style="
+            flex: 1 1 200px;
+            max-width: 240px;
+            display: flex;
+            flex-direction: column;
+            gap: 4px;
+          ">
+          <a href="#" class="nav" style="background: #e6ecff; color: #1c3399; font-weight: 700"
+            >Today's lesson</a
+          >
+          <a href="#" class="nav">Curriculum units</a>
+          <a href="#" class="nav">School Mode settings</a>
+          <a href="#" class="nav">Exit tickets</a>
+        </nav>
+
+        <main
+          style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+          <section style="display: flex; flex-direction: column; gap: 10px">
+            <span style="font-size: 14px; font-weight: 700; color: #4f5566; letter-spacing: 0.04em"
+              >TODAY · UNIT 1, LESSON 3</span
+            >
+            <h1 class="h" style="margin: 0; font-size: 30px; line-height: 1.2">
+              Romeo and Juliet, Act 1: Speaking up with evidence
+            </h1>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <span
+                style="
+                  padding: 8px 14px;
+                  border-radius: 999px;
+                  background: #ffffff;
+                  border: 1px solid #e2e3e8;
+                  font-size: 15px;
+                "
+                >Share your own ideas</span
+              >
+              <span
+                style="
+                  padding: 8px 14px;
+                  border-radius: 999px;
+                  background: #ffffff;
+                  border: 1px solid #e2e3e8;
+                  font-size: 15px;
+                "
+                >Build them through trial and error</span
+              >
+              <span
+                style="
+                  padding: 8px 14px;
+                  border-radius: 999px;
+                  background: #ffffff;
+                  border: 1px solid #e2e3e8;
+                  font-size: 15px;
+                "
+                >Double-check AI against the reading</span
+              >
+            </div>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+              gap: 16px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 20px">Lesson flow</h2>
+            <ol
+              style="
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+                gap: 12px;
+              ">
+              <li
+                style="
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #f1f3f9;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #1c3399"
+                  >1 · 3 MIN</span
+                ><strong style="font-size: 16px">Jot an idea</strong
+                ><span style="font-size: 14px; color: #4f5566">Sentence starters on screen</span>
+              </li>
+              <li
+                style="
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #f1f3f9;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #1c3399"
+                  >2 · 4 MIN</span
+                ><strong style="font-size: 16px">Turn and talk</strong
+                ><span style="font-size: 14px; color: #4f5566">Rehearse before sharing out</span>
+              </li>
+              <li
+                style="
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #fff4e8;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #8a3d06"
+                  >AS NEEDED</span
+                ><strong style="font-size: 16px">School Mode hint</strong
+                ><span style="font-size: 14px; color: #4f5566">Points back to the text</span>
+              </li>
+              <li
+                style="
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #f1f3f9;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #1c3399"
+                  >3 · 8 MIN</span
+                ><strong style="font-size: 16px">Catch the AI</strong
+                ><span style="font-size: 14px; color: #4f5566">Check a flawed answer</span>
+              </li>
+              <li
+                style="
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #e8f3ec;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #164f2b"
+                  >4 · 3 MIN</span
+                ><strong style="font-size: 16px">Exit ticket</strong
+                ><span style="font-size: 14px; color: #4f5566">Ungraded reflection</span>
+              </li>
+            </ol>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+            ">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+                gap: 12px;
+                flex-wrap: wrap;
+              ">
+              <div style="display: flex; flex-direction: column; gap: 4px">
+                <h2 class="h" style="margin: 0; font-size: 20px">
+                  What students asked School Mode
+                </h2>
+                <p style="margin: 0; font-size: 15px; color: #4f5566">
+                  Grouped by topic, so you can see what may have been missed in class. Questions are
+                  never shown with student names.
+                </p>
+              </div>
+              <span
+                style="
+                  padding: 6px 12px;
+                  border-radius: 999px;
+                  background: #f1f3f9;
+                  font-size: 14px;
+                  color: #4f5566;
+                "
+                >Since yesterday · Period 3</span
+              >
+            </div>
+
+            <ul
+              style="
+                margin: 0;
+                padding: 0;
+                list-style: none;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+              ">
+              <li
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 14px;
+                  align-items: center;
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #fff4e8;
+                ">
+                <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px">
+                  <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+                    <strong style="font-size: 17px">Who is Rosaline?</strong
+                    ><span
+                      style="
+                        font-size: 13px;
+                        font-weight: 700;
+                        color: #8a3d06;
+                        background: #ffffff;
+                        padding: 3px 8px;
+                        border-radius: 999px;
+                      "
+                      >Possible gap</span
+                    >
+                  </div>
+                  <span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                    >7 students · e.g. "why is romeo sad at the start" · "who is rosaline??"</span
+                  >
+                  <span style="font-size: 15px; line-height: 1.4"
+                    >Romeo's mood in Scenes 1–2 may not have landed, and it's key to the "love too
+                    fast" idea.</span
+                  >
+                </div>
+                <button
+                  style="
+                    min-height: 44px;
+                    padding: 0 16px;
+                    border-radius: 12px;
+                    border: 1.5px solid #c9ccd6;
+                    background: #ffffff;
+                    font: inherit;
+                    font-size: 15px;
+                    cursor: pointer;
+                  ">
+                  Add to tomorrow's warm-up
+                </button>
+              </li>
+              <li
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 14px;
+                  align-items: center;
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #fff4e8;
+                ">
+                <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px">
+                  <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+                    <strong style="font-size: 17px">Why they rhyme when they first meet</strong
+                    ><span
+                      style="
+                        font-size: 13px;
+                        font-weight: 700;
+                        color: #8a3d06;
+                        background: #ffffff;
+                        padding: 3px 8px;
+                        border-radius: 999px;
+                      "
+                      >Possible gap</span
+                    >
+                  </div>
+                  <span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                    >5 students · e.g. "what is a sonnet" · "why does the pilgrim thing rhyme"</span
+                  >
+                  <span style="font-size: 15px; line-height: 1.4"
+                    >The shared sonnet in Act 1, Scene 5 could use a short mini-lesson.</span
+                  >
+                </div>
+                <button
+                  style="
+                    min-height: 44px;
+                    padding: 0 16px;
+                    border-radius: 12px;
+                    border: 1.5px solid #c9ccd6;
+                    background: #ffffff;
+                    font: inherit;
+                    font-size: 15px;
+                    cursor: pointer;
+                  ">
+                  Add to tomorrow's warm-up
+                </button>
+              </li>
+              <li
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 14px;
+                  align-items: center;
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #f1f3f9;
+                ">
+                <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px">
+                  <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+                    <strong style="font-size: 17px">Why the families are fighting</strong
+                    ><span
+                      style="
+                        font-size: 13px;
+                        font-weight: 700;
+                        color: #1c3399;
+                        background: #ffffff;
+                        padding: 3px 8px;
+                        border-radius: 999px;
+                      "
+                      >Discussion starter</span
+                    >
+                  </div>
+                  <span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                    >4 students · e.g. "what did the montagues do"</span
+                  >
+                  <span style="font-size: 15px; line-height: 1.4"
+                    >The play never says. That makes it a good open question to start class
+                    with.</span
+                  >
+                </div>
+                <button
+                  style="
+                    min-height: 44px;
+                    padding: 0 16px;
+                    border-radius: 12px;
+                    border: 1.5px solid #c9ccd6;
+                    background: #ffffff;
+                    font: inherit;
+                    font-size: 15px;
+                    cursor: pointer;
+                  ">
+                  Use as a class question
+                </button>
+              </li>
+              <li
+                style="
+                  display: flex;
+                  flex-wrap: wrap;
+                  gap: 14px;
+                  align-items: center;
+                  padding: 16px;
+                  border-radius: 14px;
+                  background: #e8f3ec;
+                ">
+                <div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 4px">
+                  <div style="display: flex; align-items: center; gap: 8px; flex-wrap: wrap">
+                    <strong style="font-size: 17px">How old is Juliet?</strong
+                    ><span
+                      style="
+                        font-size: 13px;
+                        font-weight: 700;
+                        color: #164f2b;
+                        background: #ffffff;
+                        padding: 3px 8px;
+                        border-radius: 999px;
+                      "
+                      >Covered today</span
+                    >
+                  </div>
+                  <span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                    >3 students · already practiced in Catch the AI</span
+                  >
+                </div>
+              </li>
+            </ul>
+            <p style="margin: 0; font-size: 14px; color: #4f5566">
+              Lots of questions on a topic usually means the class needs it again, not that one
+              student is behind.
+            </p>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+            ">
+            <div style="display: flex; flex-direction: column; gap: 4px">
+              <h2 class="h" style="margin: 0; font-size: 20px">Engagement toolkit</h2>
+              <p style="margin: 0; font-size: 15px; color: #4f5566; line-height: 1.45">
+                Pick the tools that fit your class. Students can show what they've learned whether
+                they use AI or not.
+              </p>
+            </div>
+            <div
+              style="display: flex; flex-wrap: wrap; gap: 8px"
+              role="group"
+              aria-label="Tools for this lesson">
+              <button
+                aria-pressed="true"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #2443c4;
+                  background: #e6ecff;
+                  color: #1c3399;
+                  font: inherit;
+                  font-size: 15px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                ✓ Jot first
+              </button>
+              <button
+                aria-pressed="true"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #2443c4;
+                  background: #e6ecff;
+                  color: #1c3399;
+                  font: inherit;
+                  font-size: 15px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                ✓ Turn and talk
+              </button>
+              <button
+                aria-pressed="true"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #2443c4;
+                  background: #e6ecff;
+                  color: #1c3399;
+                  font: inherit;
+                  font-size: 15px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                ✓ Sentence starters
+              </button>
+              <button
+                aria-pressed="true"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #2443c4;
+                  background: #e6ecff;
+                  color: #1c3399;
+                  font: inherit;
+                  font-size: 15px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                ✓ Ungraded checkpoints
+              </button>
+              <button
+                aria-pressed="true"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #2443c4;
+                  background: #e6ecff;
+                  color: #1c3399;
+                  font: inherit;
+                  font-size: 15px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                ✓ Catch the AI demo
+              </button>
+              <button
+                aria-pressed="false"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #c9ccd6;
+                  background: #ffffff;
+                  color: #1b1f2a;
+                  font: inherit;
+                  font-size: 15px;
+                  cursor: pointer;
+                ">
+                + Share in writing
+              </button>
+              <button
+                aria-pressed="false"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #c9ccd6;
+                  background: #ffffff;
+                  color: #1b1f2a;
+                  font: inherit;
+                  font-size: 15px;
+                  cursor: pointer;
+                ">
+                + Anonymous question box
+              </button>
+              <button
+                aria-pressed="false"
+                style="
+                  min-height: 44px;
+                  padding: 0 16px;
+                  border-radius: 999px;
+                  border: 1.5px solid #c9ccd6;
+                  background: #ffffff;
+                  color: #1b1f2a;
+                  font: inherit;
+                  font-size: 15px;
+                  cursor: pointer;
+                ">
+                + Favorite mistake of the day
+              </button>
+            </div>
+            <p
+              style="
+                margin: 0;
+                padding: 12px 14px;
+                border-radius: 12px;
+                background: #f1f3f9;
+                font-size: 14px;
+                line-height: 1.45;
+              ">
+              Students hold back for lots of reasons, not just AI. Mixing tools gives every student
+              a low-risk way in.
+            </p>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+            ">
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                align-items: baseline;
+                gap: 12px;
+                flex-wrap: wrap;
+              ">
+              <h2 class="h" style="margin: 0; font-size: 20px">
+                Curriculum: Think first, then check
+              </h2>
+              <a href="#" style="font-size: 15px; font-weight: 700">See all lessons →</a>
+            </div>
+            <div
+              style="
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+                gap: 12px;
+              ">
+              <div
+                style="
+                  padding: 16px;
+                  border: 1px solid #e2e3e8;
+                  border-radius: 14px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #1c3399"
+                  >UNIT 1 · IN PROGRESS</span
+                ><strong style="font-size: 17px">Scaffolds for speaking up</strong
+                ><span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                  >Sentence starters, jot-pair-share, and guided practice that builds confidence in
+                  the material.</span
+                >
+              </div>
+              <div
+                style="
+                  padding: 16px;
+                  border: 1px solid #e2e3e8;
+                  border-radius: 14px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #4f5566"
+                  >UNIT 2</span
+                ><strong style="font-size: 17px">Low-stakes checkpoints</strong
+                ><span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                  >Ungraded check-ins where mistakes are expected and talked through as a
+                  class.</span
+                >
+              </div>
+              <div
+                style="
+                  padding: 16px;
+                  border: 1px solid #e2e3e8;
+                  border-radius: 14px;
+                  display: flex;
+                  flex-direction: column;
+                  gap: 6px;
+                ">
+                <span class="h" style="font-size: 14px; font-weight: 600; color: #4f5566"
+                  >UNIT 3</span
+                ><strong style="font-size: 17px">Catch the AI</strong
+                ><span style="font-size: 15px; color: #4f5566; line-height: 1.4"
+                  >Find where AI is wrong and try to trick it, so students see when their own
+                  judgment should win.</span
+                >
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <aside style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+            ">
+            <h2 class="h" style="margin: 0 0 6px; font-size: 20px">School Mode settings</h2>
+            <p style="margin: 0 0 10px; font-size: 14px; color: #4f5566">
+              Applies to class laptops during this period.
+            </p>
+            <div class="row">
+              <span>Ask a question before any hint</span
+              ><button class="tg" aria-pressed="true" aria-label="Ask a question before any hint">
+                <span></span>
+              </button>
+            </div>
+            <div class="row">
+              <span>Point students back to the reading</span
+              ><button
+                class="tg"
+                aria-pressed="true"
+                aria-label="Point students back to the reading">
+                <span></span>
+              </button>
+            </div>
+            <div class="row">
+              <span>Catch-the-AI challenges</span
+              ><button class="tg" aria-pressed="true" aria-label="Catch-the-AI challenges">
+                <span></span>
+              </button>
+            </div>
+            <div class="row">
+              <span>Hints per question</span
+              ><span
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 4px;
+                  border: 1.5px solid #c9ccd6;
+                  border-radius: 10px;
+                  padding: 2px;
+                "
+                ><button
+                  aria-label="Fewer hints"
+                  style="
+                    width: 40px;
+                    height: 40px;
+                    border: none;
+                    background: none;
+                    font: inherit;
+                    font-size: 20px;
+                    cursor: pointer;
+                  ">
+                  −</button
+                ><strong style="width: 24px; text-align: center">3</strong
+                ><button
+                  aria-label="More hints"
+                  style="
+                    width: 40px;
+                    height: 40px;
+                    border: none;
+                    background: none;
+                    font: inherit;
+                    font-size: 20px;
+                    cursor: pointer;
+                  ">
+                  +
+                </button></span
+              >
+            </div>
+            <div class="row">
+              <span>Never writes full answers</span
+              ><span
+                style="
+                  display: inline-flex;
+                  align-items: center;
+                  gap: 6px;
+                  font-size: 14px;
+                  color: #4f5566;
+                "
+                ><svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#4F5566"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true">
+                  <rect x="4" y="11" width="16" height="10" rx="2"></rect>
+                  <path d="M8 11V7a4 4 0 0 1 8 0v4"></path></svg
+                >Always on</span
+              >
+            </div>
+          </section>
+
+          <section
+            style="
+              background: #e6ecff;
+              border-radius: 20px;
+              padding: 22px;
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px; color: #1c3399">
+              What you'll see after class
+            </h2>
+            <ul
+              style="
+                margin: 0;
+                padding: 0 0 0 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 8px;
+                font-size: 15px;
+                line-height: 1.45;
+              ">
+              <li>Common questions, grouped by topic (no names)</li>
+              <li>How many students jotted an idea before asking for a hint (no names)</li>
+              <li>AI mistakes the class caught</li>
+              <li>How each student wants to share next time</li>
+            </ul>
+            <p style="margin: 0; font-size: 14px; color: #1c3399">
+              No grades. Hint use is never scored.
+            </p>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>

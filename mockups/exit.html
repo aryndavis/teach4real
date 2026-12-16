@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Mode: Exit ticket</title>
+    <meta
+      name="description"
+      content="An earlier static mockup screen of School Mode, a hints-only AI study helper, from a ninth-grade Romeo and Juliet lesson." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&amp;family=Libre+Franklin:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f5f0;
+      }
+
+      a {
+        color: #2443c4;
+      }
+
+      a:hover {
+        color: #16298a;
+      }
+
+      .chip {
+        font: inherit;
+        font-size: 15px;
+        padding: 10px 16px;
+        min-height: 44px;
+        border-radius: 999px;
+        border: 1.5px solid #c9ccd6;
+        background: #ffffff;
+        color: #1b1f2a;
+        cursor: pointer;
+      }
+
+      .on {
+        background: #1b1f2a;
+        color: #ffffff;
+        border-color: #1b1f2a;
+      }
+
+      .h {
+        font-family: Besley, Georgia, serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        min-height: 860px;
+        box-sizing: border-box;
+        background: #f6f5f0;
+        font-family: 'Libre Franklin', Arial, sans-serif;
+        color: #1b1f2a;
+        display: flex;
+        flex-direction: column;
+      ">
+      <header
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+          padding: 16px 28px;
+          background: #ffffff;
+          border-bottom: 1px solid #e2e3e8;
+        ">
+        <div style="display: flex; align-items: center; gap: 10px">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#2443C4"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+          </svg>
+          <span class="h" style="font-size: 20px; font-weight: 700">School Mode</span>
+        </div>
+        <div style="flex: 1 1 200px"></div>
+        <span style="font-size: 15px; color: #4f5566"
+          >Step 4 of 4 · <strong style="color: #1b1f2a">Exit ticket</strong></span
+        >
+      </header>
+
+      <main
+        style="
+          width: 100%;
+          max-width: 820px;
+          box-sizing: border-box;
+          margin: 0 auto;
+          padding: 32px 28px;
+          display: flex;
+          flex-direction: column;
+          gap: 20px;
+        ">
+        <div style="display: flex; flex-direction: column; gap: 10px">
+          <span
+            style="
+              align-self: flex-start;
+              display: inline-flex;
+              align-items: center;
+              gap: 8px;
+              padding: 6px 14px;
+              border-radius: 999px;
+              background: #e8f3ec;
+              color: #164f2b;
+              font-size: 14px;
+              font-weight: 700;
+            "
+            >Not graded · just for learning</span
+          >
+          <h1 class="h" style="margin: 0; font-size: 34px; line-height: 1.2">
+            Before you go: what are you thinking?
+          </h1>
+          <p style="margin: 0; font-size: 17px; line-height: 1.5; color: #4f5566">
+            A few lines is plenty. Wrong answers are welcome here. They show Ms. Smith what to teach
+            next.
+          </p>
+        </div>
+
+        <section
+          style="
+            background: #ffffff;
+            border: 1px solid #e2e3e8;
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+          ">
+          <label for="q1" class="h" style="font-size: 18px; font-weight: 600"
+            >1. One idea I came up with today</label
+          >
+          <textarea
+            id="q1"
+            rows="2"
+            style="
+              font: inherit;
+              font-size: 16px;
+              line-height: 1.5;
+              padding: 12px;
+              border-radius: 12px;
+              border: 1.5px solid #c9ccd6;
+              resize: vertical;
+            ">
+Romeo and Juliet fall in love really fast, and they're really young. Maybe the play is warning about rushing.</textarea>
+        </section>
+
+        <section
+          style="
+            background: #ffffff;
+            border: 1px solid #e2e3e8;
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+          ">
+          <label for="q2" class="h" style="font-size: 18px; font-weight: 600"
+            >2. Did checking the reading change your mind about anything?</label
+          >
+          <textarea
+            id="q2"
+            rows="2"
+            placeholder="Yes / no / kind of, because…"
+            style="
+              font: inherit;
+              font-size: 16px;
+              line-height: 1.5;
+              padding: 12px;
+              border-radius: 12px;
+              border: 1.5px solid #c9ccd6;
+              resize: vertical;
+            ">
+Kind of. The AI said she was 16 but she's 13. That made my idea stronger.</textarea>
+        </section>
+
+        <section
+          style="
+            background: #ffffff;
+            border: 1px solid #e2e3e8;
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+          ">
+          <span class="h" style="font-size: 18px; font-weight: 600"
+            >3. How sure do you feel about your idea?</span
+          >
+          <div
+            style="display: flex; flex-wrap: wrap; gap: 8px"
+            role="group"
+            aria-label="How sure do you feel">
+            <button class="chip" aria-pressed="false">Not yet</button>
+            <button class="chip on" aria-pressed="true">A little</button>
+            <button class="chip" aria-pressed="false">Pretty sure</button>
+            <button class="chip" aria-pressed="false">Very sure</button>
+          </div>
+        </section>
+
+        <section
+          style="
+            background: #ffffff;
+            border: 1px solid #e2e3e8;
+            border-radius: 20px;
+            padding: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+          ">
+          <span class="h" style="font-size: 18px; font-weight: 600"
+            >4. Next class, how would you like to share?</span
+          >
+          <div
+            style="display: flex; flex-wrap: wrap; gap: 8px"
+            role="group"
+            aria-label="How you'd like to share">
+            <button class="chip" aria-pressed="false">Out loud</button>
+            <button class="chip on" aria-pressed="true">
+              Out loud, after talking to a partner
+            </button>
+            <button class="chip" aria-pressed="false">In writing</button>
+          </div>
+        </section>
+
+        <div
+          style="
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+          ">
+          <span style="font-size: 15px; color: #4f5566">Only Ms. Smith sees your answers.</span>
+          <button
+            style="
+              min-height: 52px;
+              padding: 0 28px;
+              border-radius: 14px;
+              border: none;
+              background: #2443c4;
+              color: #ffffff;
+              font: inherit;
+              font-size: 17px;
+              font-weight: 700;
+              cursor: pointer;
+            ">
+            Turn in
+          </button>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,358 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>School Mode: Check AI's answer</title>
+    <meta
+      name="description"
+      content="An earlier static mockup screen of School Mode, a hints-only AI study helper, from a ninth-grade Romeo and Juliet lesson." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400..900;1,400..900&amp;family=Libre+Franklin:ital,wght@0,400..900;1,400..900&amp;display=swap"
+      rel="stylesheet" />
+    <style>
+      body {
+        margin: 0;
+        background: #f6f5f0;
+      }
+
+      a {
+        color: #2443c4;
+      }
+
+      a:hover {
+        color: #16298a;
+      }
+
+      .chip {
+        font: inherit;
+        font-size: 15px;
+        padding: 10px 14px;
+        min-height: 44px;
+        border-radius: 999px;
+        border: 1.5px solid #c9ccd6;
+        background: #ffffff;
+        color: #1b1f2a;
+        cursor: pointer;
+      }
+
+      .h {
+        font-family: Besley, Georgia, serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      style="
+        width: 100%;
+        min-height: 860px;
+        box-sizing: border-box;
+        background: #f6f5f0;
+        font-family: 'Libre Franklin', Arial, sans-serif;
+        color: #1b1f2a;
+        display: flex;
+        flex-direction: column;
+      ">
+      <header
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          align-items: center;
+          gap: 16px;
+          padding: 16px 28px;
+          background: #ffffff;
+          border-bottom: 1px solid #e2e3e8;
+        ">
+        <div style="display: flex; align-items: center; gap: 10px">
+          <svg
+            width="30"
+            height="30"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#2443C4"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <path d="M9 18h6"></path>
+            <path d="M10 22h4"></path>
+            <path d="M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"></path>
+          </svg>
+          <span class="h" style="font-size: 20px; font-weight: 700">School Mode</span>
+        </div>
+        <span
+          style="
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: #fff4e8;
+            color: #8a3d06;
+            font-size: 14px;
+            font-weight: 700;
+          "
+          ><svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="#8A3D06"
+            stroke-width="2.2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <path d="m21 21-4.3-4.3"></path></svg
+          >Catch the AI</span
+        >
+        <div style="flex: 1 1 200px"></div>
+        <span style="font-size: 15px; color: #4f5566"
+          >Step 3 of 4 · <strong style="color: #1b1f2a">Check AI against the reading</strong></span
+        >
+      </header>
+
+      <div
+        style="
+          display: flex;
+          flex-wrap: wrap;
+          gap: 24px;
+          padding: 24px 28px;
+          max-width: 1400px;
+          width: 100%;
+          box-sizing: border-box;
+          margin: 0 auto;
+        ">
+        <main
+          style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 24px;
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+            ">
+            <span
+              class="h"
+              style="font-size: 14px; font-weight: 600; color: #4f5566; letter-spacing: 0.02em"
+              >AN AI ANSWER TO CHECK</span
+            >
+            <blockquote
+              style="
+                margin: 0;
+                padding: 18px 20px;
+                background: #f1f3f9;
+                border-radius: 14px;
+                font-size: 19px;
+                line-height: 1.5;
+              ">
+              "Juliet is 16 in the play, so she's old enough to know what she wants. Her parents are
+              pushing her to wait until she's older to marry."
+            </blockquote>
+            <p style="margin: 0; font-size: 16px; color: #4f5566">
+              It sounds confident. Does the reading back it up? Check each part.
+            </p>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 24px;
+              display: flex;
+              flex-direction: column;
+              gap: 16px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 20px">
+              Is "Juliet is 16" supported by the reading?
+            </h2>
+            <div
+              style="display: flex; flex-wrap: wrap; gap: 10px"
+              role="group"
+              aria-label="Your verdict">
+              <button class="chip" aria-pressed="false">Supported</button>
+              <button
+                class="chip"
+                aria-pressed="true"
+                style="background: #1b1f2a; color: #ffffff; border-color: #1b1f2a">
+                Not supported
+              </button>
+              <button class="chip" aria-pressed="false">Can't tell yet</button>
+            </div>
+            <div style="display: flex; flex-direction: column; gap: 8px">
+              <span style="font-size: 15px; font-weight: 700">Your evidence</span>
+              <div
+                style="
+                  padding: 14px 18px;
+                  border: 1.5px dashed #9aa3c7;
+                  border-radius: 14px;
+                  font-size: 17px;
+                  line-height: 1.5;
+                  background: #fafbff;
+                ">
+                <em>"Come Lammas-eve at night shall she be fourteen."</em><br /><span
+                  style="font-size: 14px; color: #4f5566"
+                  >The Nurse · Act 1, Scene 3</span
+                >
+              </div>
+            </div>
+            <div
+              style="
+                display: flex;
+                gap: 12px;
+                align-items: flex-start;
+                padding: 16px 18px;
+                background: #e8f3ec;
+                border-radius: 14px;
+              ">
+              <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#1E6B3A"
+                stroke-width="2.2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+                style="flex: 0 0 24px">
+                <path d="M20 6 9 17l-5-5"></path>
+              </svg>
+              <div style="font-size: 16px; line-height: 1.5; color: #164f2b">
+                <strong>Nice catch.</strong> Juliet is about to turn 14, and her father actually
+                asks Paris to wait. The AI sounded sure and got two facts wrong. That's exactly why
+                you check.
+              </div>
+            </div>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 24px;
+              display: flex;
+              flex-direction: column;
+              gap: 12px;
+            ">
+            <label for="think" class="h" style="font-size: 20px; font-weight: 600"
+              >Now, what do <u>you</u> think?</label
+            >
+            <div style="display: flex; flex-wrap: wrap; gap: 8px">
+              <button class="chip">The AI said ___, but the text shows ___, so I think ___.</button>
+            </div>
+            <textarea
+              id="think"
+              rows="3"
+              style="
+                font: inherit;
+                font-size: 16px;
+                line-height: 1.5;
+                padding: 12px;
+                border-radius: 12px;
+                border: 1.5px solid #c9ccd6;
+                resize: vertical;
+              ">
+The AI said Juliet was 16, but the Nurse says she's almost 14, so I think the play wants us to notice how young she is to be rushing into marriage.</textarea>
+            <div style="display: flex; justify-content: flex-end; gap: 10px; flex-wrap: wrap">
+              <button class="chip" style="border-radius: 12px">
+                Talk it over with partner first
+              </button>
+              <button
+                style="
+                  min-height: 48px;
+                  padding: 0 22px;
+                  border-radius: 12px;
+                  border: none;
+                  background: #2443c4;
+                  color: #ffffff;
+                  font: inherit;
+                  font-size: 16px;
+                  font-weight: 700;
+                  cursor: pointer;
+                ">
+                Add to my paragraph notes
+              </button>
+            </div>
+          </section>
+        </main>
+
+        <aside style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 16px">
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 14px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px">Why check AI?</h2>
+            <ul
+              style="
+                margin: 0;
+                padding: 0 0 0 20px;
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                font-size: 16px;
+                line-height: 1.45;
+              ">
+              <li>AI can sound sure and still be wrong.</li>
+              <li>It may mix up details, or mix this play with movies and summaries.</li>
+              <li>The reading is the final word, and so is your thinking about it.</li>
+            </ul>
+          </section>
+
+          <section
+            style="
+              background: #fff4e8;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px; color: #8a3d06">
+              Mistakes you've caught
+            </h2>
+            <div style="display: flex; align-items: baseline; gap: 8px">
+              <span class="h" style="font-size: 44px; font-weight: 700; color: #8a3d06">2</span
+              ><span style="font-size: 16px">this unit</span>
+            </div>
+            <p style="margin: 0; font-size: 15px; line-height: 1.45">
+              Every catch counts. You noticed something the AI didn't.
+            </p>
+          </section>
+
+          <section
+            style="
+              background: #ffffff;
+              border: 1px solid #e2e3e8;
+              border-radius: 20px;
+              padding: 20px;
+              display: flex;
+              flex-direction: column;
+              gap: 10px;
+            ">
+            <h2 class="h" style="margin: 0; font-size: 18px">Try to trick it</h2>
+            <p style="margin: 0; font-size: 15px; line-height: 1.45; color: #4f5566">
+              Ask the AI a question about the reading that you already know the answer to. Did it
+              get it right?
+            </p>
+            <button class="chip" style="align-self: flex-start; border-radius: 12px">
+              Start a challenge
+            </button>
+          </section>
+        </aside>
+      </div>
+    </div>
+  </body>
+</html>
