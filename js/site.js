@@ -74,6 +74,11 @@
     }
   });
 
+  // Loads a fresh copy of the demo, so it works even if the demo itself gets stuck
+  $('#resetDemo').addEventListener('click', () => {
+    $('#demo').contentWindow.location.replace(`school-mode/index.html?reset=${Date.now()}`);
+  });
+
   function route() {
     const h = location.hash.slice(1);
     const p = PAGES.includes(h) ? h : 'overview';

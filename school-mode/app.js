@@ -1285,6 +1285,9 @@ ${x.q
       login(id);
     } else if (a === 'logoff') {
       logoff();
+    } else if (a === 'reset') {
+      // A fresh address keeps the browser from refilling old text
+      location.replace(`${location.pathname}?reset=${Date.now()}`);
     } else if (a === 'start') {
       const m = $('#startmenu');
       m.hidden = !m.hidden;

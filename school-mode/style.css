@@ -641,6 +641,7 @@ p {
   bottom: 34px;
   z-index: 11;
   width: 300px;
+  max-width: 100%;
   border: 1px solid #1b52c8;
   border-radius: 7px 7px 0 0;
   overflow: hidden;
@@ -730,6 +731,10 @@ p {
   border-radius: 4px;
   background: linear-gradient(#f4a23c, #d9741c);
   border: 1px solid #fff9;
+}
+
+.smfoot button i.rst {
+  background: linear-gradient(#6fbf4a, #3b8f2e);
 }
 
 /* windows */
